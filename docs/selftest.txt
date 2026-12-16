@@ -1,0 +1,7 @@
+﻿Wubi UI end-to-end compose self test
+trnt   idx=0 -> [我]  True
+wq     idx=0 -> [你]  True
+vbg    idx=0 -> [好]  True
+trwu   idx=0 -> [我们]  True
+khlg   idx=0 -> [中国]  True
+g      idx=0 -> [一]  True

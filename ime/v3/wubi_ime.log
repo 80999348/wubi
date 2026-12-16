@@ -1,0 +1,3110 @@
+11:01:00.255 Activate tid=88
+11:01:00.686 AdviseKeyEventSink advised=True
+11:01:00.686 Set OPENCLOSE=1 hr=00000000
+11:01:02.258 TestKey wParam=87 eat=1
+11:01:02.259 KeyDown wParam=87 code0=[]
+11:01:02.275 RequestEdit op=0 ctxNil=False
+11:01:02.275 Edit op=0 text=[w]
+11:01:02.276   GetSel hr=00000000 rangeNil=False
+11:01:02.277   StartComp hr=00000000 compNil=False
+11:01:02.277   SetText hr=00000000
+11:01:02.307   RES hr=00000000 phr=00000000
+11:01:02.319 TestKey wParam=81 eat=1
+11:01:02.320 KeyDown wParam=81 code0=[w]
+11:01:02.321 RequestEdit op=0 ctxNil=False
+11:01:02.321 Edit op=0 text=[wq]
+11:01:02.321   SetText2 hr=00000000
+11:01:02.343   RES hr=00000000 phr=00000000
+11:01:02.474 TestKey wParam=73 eat=1
+11:01:02.478 KeyDown wParam=73 code0=[wq]
+11:01:02.479 RequestEdit op=0 ctxNil=False
+11:01:02.479 Edit op=0 text=[wqi]
+11:01:02.479   SetText2 hr=00000000
+11:01:02.523   RES hr=00000000 phr=00000000
+11:01:03.030 TestKey wParam=32 eat=1
+11:01:03.031 KeyDown wParam=32 code0=[wqi]
+11:01:03.032 RequestEdit op=1 ctxNil=False
+11:01:03.033 Edit op=1 text=[你]
+11:01:03.037   RES hr=00000000 phr=00000000
+11:01:05.430 TestKey wParam=74 eat=1
+11:01:05.432 KeyDown wParam=74 code0=[]
+11:01:05.454 RequestEdit op=0 ctxNil=False
+11:01:05.455 Edit op=0 text=[j]
+11:01:05.456   GetSel hr=00000000 rangeNil=False
+11:01:05.456   StartComp hr=00000000 compNil=False
+11:01:05.457   SetText hr=00000000
+11:01:05.485   RES hr=00000000 phr=00000000
+11:01:07.032 TestKey wParam=32 eat=1
+11:01:07.033 KeyDown wParam=32 code0=[j]
+11:01:07.033 RequestEdit op=1 ctxNil=False
+11:01:07.033 Edit op=1 text=[是]
+11:01:07.034   RES hr=00000000 phr=00000000
+11:01:10.819 TestKey wParam=71 eat=1
+11:01:10.820 KeyDown wParam=71 code0=[]
+11:01:10.830 RequestEdit op=0 ctxNil=False
+11:01:10.830 Edit op=0 text=[g]
+11:01:10.830   GetSel hr=00000000 rangeNil=False
+11:01:10.830   StartComp hr=00000000 compNil=False
+11:01:10.831   SetText hr=00000000
+11:01:10.853   RES hr=00000000 phr=00000000
+11:01:10.946 TestKey wParam=32 eat=1
+11:01:10.946 KeyDown wParam=32 code0=[g]
+11:01:10.946 RequestEdit op=1 ctxNil=False
+11:01:10.946 Edit op=1 text=[一]
+11:01:10.948   RES hr=00000000 phr=00000000
+11:01:11.108 TestKey wParam=87 eat=1
+11:01:11.109 KeyDown wParam=87 code0=[]
+11:01:11.145 RequestEdit op=0 ctxNil=False
+11:01:11.146 Edit op=0 text=[w]
+11:01:11.146   GetSel hr=00000000 rangeNil=False
+11:01:11.147   StartComp hr=00000000 compNil=False
+11:01:11.147   SetText hr=00000000
+11:01:11.151   RES hr=00000000 phr=00000000
+11:01:11.221 TestKey wParam=72 eat=1
+11:01:11.221 KeyDown wParam=72 code0=[w]
+11:01:11.221 RequestEdit op=0 ctxNil=False
+11:01:11.222 Edit op=0 text=[wh]
+11:01:11.222   SetText2 hr=00000000
+11:01:11.233   RES hr=00000000 phr=00000000
+11:01:11.316 TestKey wParam=32 eat=1
+11:01:11.316 KeyDown wParam=32 code0=[wh]
+11:01:11.317 RequestEdit op=1 ctxNil=False
+11:01:11.317 Edit op=1 text=[个]
+11:01:11.318   RES hr=00000000 phr=00000000
+11:01:11.617 TestKey wParam=73 eat=1
+11:01:11.618 KeyDown wParam=73 code0=[]
+11:01:11.629 RequestEdit op=0 ctxNil=False
+11:01:11.629 Edit op=0 text=[i]
+11:01:11.630   GetSel hr=00000000 rangeNil=False
+11:01:11.630   StartComp hr=00000000 compNil=False
+11:01:11.630   SetText hr=00000000
+11:01:11.642   RES hr=00000000 phr=00000000
+11:01:11.740 TestKey wParam=80 eat=1
+11:01:11.740 KeyDown wParam=80 code0=[i]
+11:01:11.741 RequestEdit op=0 ctxNil=False
+11:01:11.741 Edit op=0 text=[ip]
+11:01:11.742   SetText2 hr=00000000
+11:01:11.762   RES hr=00000000 phr=00000000
+11:01:12.022 TestKey wParam=73 eat=1
+11:01:12.023 KeyDown wParam=73 code0=[ip]
+11:01:12.024 RequestEdit op=0 ctxNil=False
+11:01:12.025 Edit op=0 text=[ipi]
+11:01:12.025   SetText2 hr=00000000
+11:01:12.125   RES hr=00000000 phr=00000000
+11:01:12.648 TestKey wParam=8 eat=1
+11:01:12.648 KeyDown wParam=8 code0=[ipi]
+11:01:12.649 RequestEdit op=0 ctxNil=False
+11:01:12.650 Edit op=0 text=[ip]
+11:01:12.650   SetText2 hr=00000000
+11:01:12.652   RES hr=00000000 phr=00000000
+11:01:13.305 TestKey wParam=75 eat=1
+11:01:13.306 KeyDown wParam=75 code0=[ip]
+11:01:13.307 RequestEdit op=0 ctxNil=False
+11:01:13.307 Edit op=0 text=[ipk]
+11:01:13.307   SetText2 hr=00000000
+11:01:13.348   RES hr=00000000 phr=00000000
+11:01:13.453 TestKey wParam=77 eat=1
+11:01:13.454 KeyDown wParam=77 code0=[ipk]
+11:01:13.454 RequestEdit op=0 ctxNil=False
+11:01:13.454 Edit op=0 text=[ipkm]
+11:01:13.455   SetText2 hr=00000000
+11:01:13.463   RES hr=00000000 phr=00000000
+11:01:16.796 TestKey wParam=187 eat=0
+11:01:17.858 TestKey wParam=51 eat=1
+11:01:17.858 KeyDown wParam=51 code0=[ipkm]
+11:01:17.858 RequestEdit op=1 ctxNil=False
+11:01:17.859 Edit op=1 text=[演员]
+11:01:17.861   RES hr=00000000 phr=00000000
+11:01:19.631 TestKey wParam=188 eat=0
+11:01:21.106 TestKey wParam=71 eat=1
+11:01:21.107 KeyDown wParam=71 code0=[]
+11:01:21.117 RequestEdit op=0 ctxNil=False
+11:01:21.117 Edit op=0 text=[g]
+11:01:21.117   GetSel hr=00000000 rangeNil=False
+11:01:21.117   StartComp hr=00000000 compNil=False
+11:01:21.118   SetText hr=00000000
+11:01:21.120   RES hr=00000000 phr=00000000
+11:01:21.211 TestKey wParam=73 eat=1
+11:01:21.211 KeyDown wParam=73 code0=[g]
+11:01:21.212 RequestEdit op=0 ctxNil=False
+11:01:21.212 Edit op=0 text=[gi]
+11:01:21.213   SetText2 hr=00000000
+11:01:21.220   RES hr=00000000 phr=00000000
+11:01:21.317 TestKey wParam=80 eat=1
+11:01:21.317 KeyDown wParam=80 code0=[gi]
+11:01:21.317 RequestEdit op=0 ctxNil=False
+11:01:21.317 Edit op=0 text=[gip]
+11:01:21.318   SetText2 hr=00000000
+11:01:21.330   RES hr=00000000 phr=00000000
+11:01:21.797 TestKey wParam=32 eat=1
+11:01:21.797 KeyDown wParam=32 code0=[gip]
+11:01:21.797 RequestEdit op=1 ctxNil=False
+11:01:21.797 Edit op=1 text=[还]
+11:01:21.799   RES hr=00000000 phr=00000000
+11:01:21.970 TestKey wParam=74 eat=1
+11:01:21.971 KeyDown wParam=74 code0=[]
+11:01:21.977 RequestEdit op=0 ctxNil=False
+11:01:21.977 Edit op=0 text=[j]
+11:01:21.977   GetSel hr=00000000 rangeNil=False
+11:01:21.978   StartComp hr=00000000 compNil=False
+11:01:21.978   SetText hr=00000000
+11:01:21.981   RES hr=00000000 phr=00000000
+11:01:22.074 TestKey wParam=32 eat=1
+11:01:22.074 KeyDown wParam=32 code0=[j]
+11:01:22.075 RequestEdit op=1 ctxNil=False
+11:01:22.075 Edit op=1 text=[是]
+11:01:22.076   RES hr=00000000 phr=00000000
+11:01:22.744 TestKey wParam=71 eat=1
+11:01:22.747 KeyDown wParam=71 code0=[]
+11:01:22.781 RequestEdit op=0 ctxNil=False
+11:01:22.782 Edit op=0 text=[g]
+11:01:22.782   GetSel hr=00000000 rangeNil=False
+11:01:22.782   StartComp hr=00000000 compNil=False
+11:01:22.783   SetText hr=00000000
+11:01:22.786   RES hr=00000000 phr=00000000
+11:01:22.874 TestKey wParam=32 eat=1
+11:01:22.875 KeyDown wParam=32 code0=[g]
+11:01:22.875 RequestEdit op=1 ctxNil=False
+11:01:22.876 Edit op=1 text=[一]
+11:01:22.878   RES hr=00000000 phr=00000000
+11:01:23.120 TestKey wParam=87 eat=1
+11:01:23.121 KeyDown wParam=87 code0=[]
+11:01:23.141 RequestEdit op=0 ctxNil=False
+11:01:23.142 Edit op=0 text=[w]
+11:01:23.142   GetSel hr=00000000 rangeNil=False
+11:01:23.142   StartComp hr=00000000 compNil=False
+11:01:23.143   SetText hr=00000000
+11:01:23.147   RES hr=00000000 phr=00000000
+11:01:23.278 TestKey wParam=72 eat=1
+11:01:23.279 KeyDown wParam=72 code0=[w]
+11:01:23.279 RequestEdit op=0 ctxNil=False
+11:01:23.279 Edit op=0 text=[wh]
+11:01:23.280   SetText2 hr=00000000
+11:01:23.281   RES hr=00000000 phr=00000000
+11:01:23.375 TestKey wParam=32 eat=1
+11:01:23.376 KeyDown wParam=32 code0=[wh]
+11:01:23.376 RequestEdit op=1 ctxNil=False
+11:01:23.376 Edit op=1 text=[个]
+11:01:23.377   RES hr=00000000 phr=00000000
+11:01:26.285 TestKey wParam=78 eat=1
+11:01:26.286 KeyDown wParam=78 code0=[]
+11:01:26.309 RequestEdit op=0 ctxNil=False
+11:01:26.309 Edit op=0 text=[n]
+11:01:26.310   GetSel hr=00000000 rangeNil=False
+11:01:26.311   StartComp hr=00000000 compNil=False
+11:01:26.311   SetText hr=00000000
+11:01:26.316   RES hr=00000000 phr=00000000
+11:01:26.379 TestKey wParam=70 eat=1
+11:01:26.379 KeyDown wParam=70 code0=[n]
+11:01:26.380 RequestEdit op=0 ctxNil=False
+11:01:26.380 Edit op=0 text=[nf]
+11:01:26.381   SetText2 hr=00000000
+11:01:26.382   RES hr=00000000 phr=00000000
+11:01:26.492 TestKey wParam=73 eat=1
+11:01:26.493 KeyDown wParam=73 code0=[nf]
+11:01:26.493 RequestEdit op=0 ctxNil=False
+11:01:26.493 Edit op=0 text=[nfi]
+11:01:26.493   SetText2 hr=00000000
+11:01:26.533   RES hr=00000000 phr=00000000
+11:01:26.642 TestKey wParam=80 eat=1
+11:01:26.643 KeyDown wParam=80 code0=[nfi]
+11:01:26.643 RequestEdit op=0 ctxNil=False
+11:01:26.644 Edit op=0 text=[nfip]
+11:01:26.645   SetText2 hr=00000000
+11:01:26.648   RES hr=00000000 phr=00000000
+11:01:27.445 TestKey wParam=32 eat=1
+11:01:27.446 KeyDown wParam=32 code0=[nfip]
+11:01:27.446 RequestEdit op=1 ctxNil=False
+11:01:27.446 Edit op=1 text=[导演]
+11:01:27.447   RES hr=00000000 phr=00000000
+11:01:37.324 Activate tid=88
+11:01:37.750 AdviseKeyEventSink advised=True
+11:01:37.753 Set OPENCLOSE=1 hr=00000000
+11:01:47.773 Activate tid=88
+11:01:48.214 AdviseKeyEventSink advised=True
+11:01:48.216 Set OPENCLOSE=1 hr=00000000
+11:01:49.663 Activate tid=88
+11:01:50.095 AdviseKeyEventSink advised=True
+11:01:50.117 Set OPENCLOSE=1 hr=00000000
+11:05:21.794 Activate tid=56
+11:05:22.248 AdviseKeyEventSink advised=True
+11:05:22.250 Set OPENCLOSE=1 hr=00000000
+11:05:22.268 Activate tid=88
+11:05:22.715 AdviseKeyEventSink advised=True
+11:05:22.716 Set OPENCLOSE=1 hr=00000000
+11:12:22.689 Activate tid=88
+11:12:23.126 AdviseKeyEventSink advised=True
+11:12:23.127 Set OPENCLOSE=1 hr=00000000
+11:12:25.478 TestKey wParam=86 eat=1
+11:12:25.479 KeyDown wParam=86 code0=[]
+11:12:25.491 RequestEdit op=0 ctxNil=False
+11:12:25.491 Edit op=0 text=[v]
+11:12:25.492   GetSel hr=00000000 rangeNil=False
+11:12:25.492   StartComp hr=00000000 compNil=False
+11:12:25.493   SetText hr=00000000
+11:12:25.540   RES hr=00000000 phr=00000000
+11:12:25.612 TestKey wParam=66 eat=1
+11:12:25.615 KeyDown wParam=66 code0=[v]
+11:12:25.616 RequestEdit op=0 ctxNil=False
+11:12:25.617 Edit op=0 text=[vb]
+11:12:25.618   SetText2 hr=00000000
+11:12:25.671   RES hr=00000000 phr=00000000
+11:12:25.770 TestKey wParam=32 eat=1
+11:12:25.772 KeyDown wParam=32 code0=[vb]
+11:12:25.772 RequestEdit op=1 ctxNil=False
+11:12:25.772 Edit op=1 text=[好]
+11:12:25.774   RES hr=00000000 phr=00000000
+11:12:26.337 TestKey wParam=66 eat=1
+11:12:26.338 KeyDown wParam=66 code0=[]
+11:12:26.342 RequestEdit op=0 ctxNil=False
+11:12:26.343 Edit op=0 text=[b]
+11:12:26.343   GetSel hr=00000000 rangeNil=False
+11:12:26.343   StartComp hr=00000000 compNil=False
+11:12:26.343   SetText hr=00000000
+11:12:26.373   RES hr=00000000 phr=00000000
+11:12:26.435 TestKey wParam=32 eat=1
+11:12:26.435 KeyDown wParam=32 code0=[b]
+11:12:26.435 RequestEdit op=1 ctxNil=False
+11:12:26.436 Edit op=1 text=[了]
+11:12:26.437   RES hr=00000000 phr=00000000
+11:12:34.253 Activate tid=88
+11:12:34.734 AdviseKeyEventSink advised=True
+11:12:34.736 Set OPENCLOSE=1 hr=00000000
+11:13:19.473 Activate tid=88
+11:13:19.900 AdviseKeyEventSink advised=True
+11:13:19.900 Set OPENCLOSE=1 hr=00000000
+11:13:20.259 Activate tid=24
+11:13:20.685 AdviseKeyEventSink advised=True
+11:13:20.687 Set OPENCLOSE=1 hr=00000000
+11:13:40.046 KeyDown wParam=84 code0=[]
+11:13:40.065 RequestEdit op=0 ctxNil=False
+11:13:40.065 Edit op=0 text=[t]
+11:13:40.066   GetSel hr=00000000 rangeNil=False
+11:13:40.066   StartComp hr=00000000 compNil=False
+11:13:40.066   SetText hr=00000000
+11:13:40.111   RES hr=00000000 phr=00000000
+11:13:40.212 KeyDown wParam=71 code0=[t]
+11:13:40.214 RequestEdit op=0 ctxNil=False
+11:13:40.214 Edit op=0 text=[tg]
+11:13:40.215   SetText2 hr=00000000
+11:13:40.264   RES hr=00000000 phr=00000000
+11:13:40.370 KeyDown wParam=74 code0=[tg]
+11:13:40.370 RequestEdit op=0 ctxNil=False
+11:13:40.370 Edit op=0 text=[tgj]
+11:13:40.371   SetText2 hr=00000000
+11:13:40.393   RES hr=00000000 phr=00000000
+11:13:40.492 KeyDown wParam=32 code0=[tgj]
+11:13:40.492 RequestEdit op=1 ctxNil=False
+11:13:40.492 Edit op=1 text=[重]
+11:13:40.493   RES hr=00000000 phr=00000000
+11:13:40.882 KeyDown wParam=89 code0=[]
+11:13:40.899 RequestEdit op=0 ctxNil=False
+11:13:40.899 Edit op=0 text=[y]
+11:13:40.899   GetSel hr=00000000 rangeNil=False
+11:13:40.900   StartComp hr=00000000 compNil=False
+11:13:40.900   SetText hr=00000000
+11:13:40.927   RES hr=00000000 phr=00000000
+11:13:41.067 KeyDown wParam=78 code0=[y]
+11:13:41.069 RequestEdit op=0 ctxNil=False
+11:13:41.069 Edit op=0 text=[yn]
+11:13:41.070   SetText2 hr=00000000
+11:13:41.080   RES hr=00000000 phr=00000000
+11:13:41.189 KeyDown wParam=75 code0=[yn]
+11:13:41.189 RequestEdit op=0 ctxNil=False
+11:13:41.189 Edit op=0 text=[ynk]
+11:13:41.190   SetText2 hr=00000000
+11:13:41.223   RES hr=00000000 phr=00000000
+11:13:41.304 KeyDown wParam=32 code0=[ynk]
+11:13:41.304 RequestEdit op=1 ctxNil=False
+11:13:41.304 Edit op=1 text=[启]
+11:13:41.306   RES hr=00000000 phr=00000000
+11:13:41.628 KeyDown wParam=84 code0=[]
+11:13:41.646 RequestEdit op=0 ctxNil=False
+11:13:41.646 Edit op=0 text=[t]
+11:13:41.646   GetSel hr=00000000 rangeNil=False
+11:13:41.647   StartComp hr=00000000 compNil=False
+11:13:41.647   SetText hr=00000000
+11:13:41.651   RES hr=00000000 phr=00000000
+11:13:41.751 KeyDown wParam=77 code0=[t]
+11:13:41.753 RequestEdit op=0 ctxNil=False
+11:13:41.753 Edit op=0 text=[tm]
+11:13:41.753   SetText2 hr=00000000
+11:13:41.762   RES hr=00000000 phr=00000000
+11:13:41.862 KeyDown wParam=87 code0=[tm]
+11:13:41.863 RequestEdit op=0 ctxNil=False
+11:13:41.863 Edit op=0 text=[tmw]
+11:13:41.864   SetText2 hr=00000000
+11:13:41.907   RES hr=00000000 phr=00000000
+11:13:42.030 KeyDown wParam=89 code0=[tmw]
+11:13:42.030 RequestEdit op=0 ctxNil=False
+11:13:42.031 Edit op=0 text=[tmwy]
+11:13:42.031   SetText2 hr=00000000
+11:13:42.059   RES hr=00000000 phr=00000000
+11:13:44.341 KeyDown wParam=8 code0=[tmwy]
+11:13:44.342 RequestEdit op=0 ctxNil=False
+11:13:44.342 Edit op=0 text=[tmw]
+11:13:44.342   SetText2 hr=00000000
+11:13:44.345   RES hr=00000000 phr=00000000
+11:13:44.525 KeyDown wParam=8 code0=[tmw]
+11:13:44.527 RequestEdit op=0 ctxNil=False
+11:13:44.527 Edit op=0 text=[tm]
+11:13:44.527   SetText2 hr=00000000
+11:13:44.530   RES hr=00000000 phr=00000000
+11:13:44.729 KeyDown wParam=8 code0=[tm]
+11:13:44.745 RequestEdit op=0 ctxNil=False
+11:13:44.746 Edit op=0 text=[t]
+11:13:44.746   SetText2 hr=00000000
+11:13:44.748   RES hr=00000000 phr=00000000
+11:13:45.262 KeyDown wParam=8 code0=[t]
+11:13:45.263 RequestEdit op=2 ctxNil=False
+11:13:45.263 Edit op=2 text=[]
+11:13:45.265   RES hr=00000000 phr=00000000
+11:13:45.874 KeyDown wParam=84 code0=[]
+11:13:45.892 RequestEdit op=0 ctxNil=False
+11:13:45.892 Edit op=0 text=[t]
+11:13:45.893   GetSel hr=00000000 rangeNil=False
+11:13:45.893   StartComp hr=00000000 compNil=False
+11:13:45.893   SetText hr=00000000
+11:13:45.897   RES hr=00000000 phr=00000000
+11:13:46.024 KeyDown wParam=77 code0=[t]
+11:13:46.025 RequestEdit op=0 ctxNil=False
+11:13:46.026 Edit op=0 text=[tm]
+11:13:46.026   SetText2 hr=00000000
+11:13:46.028   RES hr=00000000 phr=00000000
+11:13:46.091 KeyDown wParam=87 code0=[tm]
+11:13:46.092 RequestEdit op=0 ctxNil=False
+11:13:46.092 Edit op=0 text=[tmw]
+11:13:46.092   SetText2 hr=00000000
+11:13:46.094   RES hr=00000000 phr=00000000
+11:13:46.339 KeyDown wParam=89 code0=[tmw]
+11:13:46.340 RequestEdit op=0 ctxNil=False
+11:13:46.340 Edit op=0 text=[tmwy]
+11:13:46.340   SetText2 hr=00000000
+11:13:46.342   RES hr=00000000 phr=00000000
+11:13:48.956 KeyDown wParam=8 code0=[tmwy]
+11:13:48.956 RequestEdit op=0 ctxNil=False
+11:13:48.957 Edit op=0 text=[tmw]
+11:13:48.957   SetText2 hr=00000000
+11:13:48.960   RES hr=00000000 phr=00000000
+11:13:49.409 KeyDown wParam=8 code0=[tmw]
+11:13:49.410 RequestEdit op=0 ctxNil=False
+11:13:49.411 Edit op=0 text=[tm]
+11:13:49.411   SetText2 hr=00000000
+11:13:49.413   RES hr=00000000 phr=00000000
+11:13:50.017 KeyDown wParam=8 code0=[tm]
+11:13:50.043 RequestEdit op=0 ctxNil=False
+11:13:50.043 Edit op=0 text=[t]
+11:13:50.044   SetText2 hr=00000000
+11:13:50.046   RES hr=00000000 phr=00000000
+11:13:50.174 KeyDown wParam=8 code0=[t]
+11:13:50.175 RequestEdit op=2 ctxNil=False
+11:13:50.175 Edit op=2 text=[]
+11:13:50.176   RES hr=00000000 phr=00000000
+11:13:50.758 KeyDown wParam=84 code0=[]
+11:13:50.775 RequestEdit op=0 ctxNil=False
+11:13:50.776 Edit op=0 text=[t]
+11:13:50.776   GetSel hr=00000000 rangeNil=False
+11:13:50.776   StartComp hr=00000000 compNil=False
+11:13:50.776   SetText hr=00000000
+11:13:50.780   RES hr=00000000 phr=00000000
+11:13:50.900 KeyDown wParam=77 code0=[t]
+11:13:50.905 RequestEdit op=0 ctxNil=False
+11:13:50.907 Edit op=0 text=[tm]
+11:13:50.907   SetText2 hr=00000000
+11:13:50.918   RES hr=00000000 phr=00000000
+11:13:51.011 KeyDown wParam=71 code0=[tm]
+11:13:51.011 RequestEdit op=0 ctxNil=False
+11:13:51.011 Edit op=0 text=[tmg]
+11:13:51.011   SetText2 hr=00000000
+11:13:51.034   RES hr=00000000 phr=00000000
+11:13:51.565 KeyDown wParam=32 code0=[tmg]
+11:13:51.565 RequestEdit op=1 ctxNil=False
+11:13:51.566 Edit op=1 text=[微]
+11:13:51.567   RES hr=00000000 phr=00000000
+11:13:51.800 KeyDown wParam=87 code0=[]
+11:13:51.822 RequestEdit op=0 ctxNil=False
+11:13:51.823 Edit op=0 text=[w]
+11:13:51.823   GetSel hr=00000000 rangeNil=False
+11:13:51.823   StartComp hr=00000000 compNil=False
+11:13:51.824   SetText hr=00000000
+11:13:51.827   RES hr=00000000 phr=00000000
+11:13:51.995 KeyDown wParam=89 code0=[w]
+11:13:51.998 RequestEdit op=0 ctxNil=False
+11:13:51.998 Edit op=0 text=[wy]
+11:13:51.999   SetText2 hr=00000000
+11:13:52.001   RES hr=00000000 phr=00000000
+11:13:52.577 KeyDown wParam=32 code0=[wy]
+11:13:52.578 RequestEdit op=1 ctxNil=False
+11:13:52.579 Edit op=1 text=[信]
+11:13:52.584   RES hr=00000000 phr=00000000
+11:13:54.832 KeyDown wParam=188 code0=[]
+11:13:57.014 KeyDown wParam=71 code0=[]
+11:13:57.025 RequestEdit op=0 ctxNil=False
+11:13:57.025 Edit op=0 text=[g]
+11:13:57.025   GetSel hr=00000000 rangeNil=False
+11:13:57.025   StartComp hr=00000000 compNil=False
+11:13:57.026   SetText hr=00000000
+11:13:57.040   RES hr=00000000 phr=00000000
+11:13:57.146 KeyDown wParam=77 code0=[g]
+11:13:57.148 RequestEdit op=0 ctxNil=False
+11:13:57.148 Edit op=0 text=[gm]
+11:13:57.149   SetText2 hr=00000000
+11:13:57.152   RES hr=00000000 phr=00000000
+11:13:57.295 KeyDown wParam=68 code0=[gm]
+11:13:57.296 RequestEdit op=0 ctxNil=False
+11:13:57.296 Edit op=0 text=[gmd]
+11:13:57.297   SetText2 hr=00000000
+11:13:57.346   RES hr=00000000 phr=00000000
+11:13:57.409 KeyDown wParam=72 code0=[gmd]
+11:13:57.410 RequestEdit op=0 ctxNil=False
+11:13:57.410 Edit op=0 text=[gmdh]
+11:13:57.411   SetText2 hr=00000000
+11:13:57.415   RES hr=00000000 phr=00000000
+11:13:57.890 KeyDown wParam=32 code0=[gmdh]
+11:13:57.890 RequestEdit op=1 ctxNil=False
+11:13:57.890 Edit op=1 text=[现在]
+11:13:57.892   RES hr=00000000 phr=00000000
+11:13:58.573 KeyDown wParam=83 code0=[]
+11:13:58.603 RequestEdit op=0 ctxNil=False
+11:13:58.604 Edit op=0 text=[s]
+11:13:58.604   GetSel hr=00000000 rangeNil=False
+11:13:58.604   StartComp hr=00000000 compNil=False
+11:13:58.605   SetText hr=00000000
+11:13:58.610   RES hr=00000000 phr=00000000
+11:13:58.670 KeyDown wParam=75 code0=[s]
+11:13:58.671 RequestEdit op=0 ctxNil=False
+11:13:58.671 Edit op=0 text=[sk]
+11:13:58.672   SetText2 hr=00000000
+11:13:58.686   RES hr=00000000 phr=00000000
+11:13:58.819 KeyDown wParam=32 code0=[sk]
+11:13:58.820 RequestEdit op=1 ctxNil=False
+11:13:58.820 Edit op=1 text=[可]
+11:13:58.823   RES hr=00000000 phr=00000000
+11:13:59.054 KeyDown wParam=67 code0=[]
+11:13:59.059 RequestEdit op=0 ctxNil=False
+11:13:59.059 Edit op=0 text=[c]
+11:13:59.060   GetSel hr=00000000 rangeNil=False
+11:13:59.060   StartComp hr=00000000 compNil=False
+11:13:59.060   SetText hr=00000000
+11:13:59.064   RES hr=00000000 phr=00000000
+11:13:59.159 KeyDown wParam=32 code0=[c]
+11:13:59.159 RequestEdit op=1 ctxNil=False
+11:13:59.159 Edit op=1 text=[以]
+11:13:59.161   RES hr=00000000 phr=00000000
+11:13:59.424 KeyDown wParam=66 code0=[]
+11:13:59.430 RequestEdit op=0 ctxNil=False
+11:13:59.430 Edit op=0 text=[b]
+11:13:59.430   GetSel hr=00000000 rangeNil=False
+11:13:59.430   StartComp hr=00000000 compNil=False
+11:13:59.430   SetText hr=00000000
+11:13:59.435   RES hr=00000000 phr=00000000
+11:13:59.530 KeyDown wParam=32 code0=[b]
+11:13:59.530 RequestEdit op=1 ctxNil=False
+11:13:59.531 Edit op=1 text=[了]
+11:13:59.532   RES hr=00000000 phr=00000000
+11:14:00.314 KeyDown wParam=188 code0=[]
+11:14:00.577 KeyDown wParam=87 code0=[]
+11:14:00.588 RequestEdit op=0 ctxNil=False
+11:14:00.589 Edit op=0 text=[w]
+11:14:00.589   GetSel hr=00000000 rangeNil=False
+11:14:00.589   StartComp hr=00000000 compNil=False
+11:14:00.589   SetText hr=00000000
+11:14:00.592   RES hr=00000000 phr=00000000
+11:14:00.664 KeyDown wParam=74 code0=[w]
+11:14:00.665 RequestEdit op=0 ctxNil=False
+11:14:00.665 Edit op=0 text=[wj]
+11:14:00.665   SetText2 hr=00000000
+11:14:00.667   RES hr=00000000 phr=00000000
+11:14:00.769 KeyDown wParam=71 code0=[wj]
+11:14:00.770 RequestEdit op=0 ctxNil=False
+11:14:00.770 Edit op=0 text=[wjg]
+11:14:00.771   SetText2 hr=00000000
+11:14:00.871   RES hr=00000000 phr=00000000
+11:14:00.872 KeyDown wParam=32 code0=[wjg]
+11:14:00.872 RequestEdit op=1 ctxNil=False
+11:14:00.873 Edit op=1 text=[但]
+11:14:00.875   RES hr=00000000 phr=00000000
+11:14:01.806 KeyDown wParam=16 code0=[]
+11:14:02.081 KeyDown wParam=87 code0=[]
+11:14:02.092 RequestEdit op=0 ctxNil=False
+11:14:02.093 Edit op=0 text=[w]
+11:14:02.093   GetSel hr=00000000 rangeNil=False
+11:14:02.093   StartComp hr=00000000 compNil=False
+11:14:02.093   SetText hr=00000000
+11:14:02.096   RES hr=00000000 phr=00000000
+11:14:02.226 KeyDown wParam=80 code0=[w]
+11:14:02.228 RequestEdit op=0 ctxNil=False
+11:14:02.228 Edit op=0 text=[wp]
+11:14:02.229   SetText2 hr=00000000
+11:14:02.294   RES hr=00000000 phr=00000000
+11:14:02.424 KeyDown wParam=83 code0=[wp]
+11:14:02.424 RequestEdit op=0 ctxNil=False
+11:14:02.425 Edit op=0 text=[wps]
+11:14:02.425   SetText2 hr=00000000
+11:14:02.431   RES hr=00000000 phr=00000000
+11:14:03.253 KeyDown wParam=16 code0=[wps]
+11:21:35.158 Activate tid=24
+11:21:35.611 AdviseKeyEventSink advised=True
+11:21:35.613 Set OPENCLOSE=1 hr=00000000
+11:21:38.331 KeyDown wParam=71 code0=[]
+11:21:38.371 RequestEdit op=0 ctxNil=False
+11:21:38.372 Edit op=0 text=[g]
+11:21:38.373   GetSel hr=00000000 rangeNil=False
+11:21:38.374   StartComp hr=00000000 compNil=False
+11:21:38.374   SetText hr=00000000
+11:21:38.379   RES hr=00000000 phr=00000000
+11:21:38.453 KeyDown wParam=77 code0=[g]
+11:21:38.454 RequestEdit op=0 ctxNil=False
+11:21:38.454 Edit op=0 text=[gm]
+11:21:38.455   SetText2 hr=00000000
+11:21:38.459   RES hr=00000000 phr=00000000
+11:21:39.176 KeyDown wParam=68 code0=[gm]
+11:21:39.177 RequestEdit op=0 ctxNil=False
+11:21:39.178 Edit op=0 text=[gmd]
+11:21:39.179   SetText2 hr=00000000
+11:21:39.191   RES hr=00000000 phr=00000000
+11:21:39.351 KeyDown wParam=72 code0=[gmd]
+11:21:39.352 RequestEdit op=0 ctxNil=False
+11:21:39.352 Edit op=0 text=[gmdh]
+11:21:39.352   SetText2 hr=00000000
+11:21:39.354   RES hr=00000000 phr=00000000
+11:21:39.809 KeyDown wParam=32 code0=[gmdh]
+11:21:39.810 RequestEdit op=1 ctxNil=False
+11:21:39.811 Edit op=1 text=[现在]
+11:21:39.815   RES hr=00000000 phr=00000000
+11:21:39.997 KeyDown wParam=83 code0=[]
+11:21:40.015 RequestEdit op=0 ctxNil=False
+11:21:40.015 Edit op=0 text=[s]
+11:21:40.015   GetSel hr=00000000 rangeNil=False
+11:21:40.016   StartComp hr=00000000 compNil=False
+11:21:40.016   SetText hr=00000000
+11:21:40.022   RES hr=00000000 phr=00000000
+11:21:40.068 KeyDown wParam=75 code0=[s]
+11:21:40.068 RequestEdit op=0 ctxNil=False
+11:21:40.069 Edit op=0 text=[sk]
+11:21:40.069   SetText2 hr=00000000
+11:21:40.071   RES hr=00000000 phr=00000000
+11:21:40.147 KeyDown wParam=32 code0=[sk]
+11:21:40.148 RequestEdit op=1 ctxNil=False
+11:21:40.148 Edit op=1 text=[可]
+11:21:40.150   RES hr=00000000 phr=00000000
+11:21:40.343 KeyDown wParam=67 code0=[]
+11:21:40.348 RequestEdit op=0 ctxNil=False
+11:21:40.348 Edit op=0 text=[c]
+11:21:40.348   GetSel hr=00000000 rangeNil=False
+11:21:40.349   StartComp hr=00000000 compNil=False
+11:21:40.349   SetText hr=00000000
+11:21:40.352   RES hr=00000000 phr=00000000
+11:21:40.434 KeyDown wParam=32 code0=[c]
+11:21:40.435 RequestEdit op=1 ctxNil=False
+11:21:40.435 Edit op=1 text=[以]
+11:21:40.436   RES hr=00000000 phr=00000000
+11:21:40.793 KeyDown wParam=66 code0=[]
+11:21:40.798 RequestEdit op=0 ctxNil=False
+11:21:40.799 Edit op=0 text=[b]
+11:21:40.799   GetSel hr=00000000 rangeNil=False
+11:21:40.799   StartComp hr=00000000 compNil=False
+11:21:40.799   SetText hr=00000000
+11:21:40.803   RES hr=00000000 phr=00000000
+11:21:40.893 KeyDown wParam=32 code0=[b]
+11:21:40.893 RequestEdit op=1 ctxNil=False
+11:21:40.894 Edit op=1 text=[了]
+11:21:40.896   RES hr=00000000 phr=00000000
+11:21:41.137 KeyDown wParam=188 code0=[]
+11:21:42.426 KeyDown wParam=76 code0=[]
+11:21:42.451 RequestEdit op=0 ctxNil=False
+11:21:42.452 Edit op=0 text=[l]
+11:21:42.453   GetSel hr=00000000 rangeNil=False
+11:21:42.453   StartComp hr=00000000 compNil=False
+11:21:42.454   SetText hr=00000000
+11:21:42.460   RES hr=00000000 phr=00000000
+11:21:42.546 KeyDown wParam=75 code0=[l]
+11:21:42.548 RequestEdit op=0 ctxNil=False
+11:21:42.548 Edit op=0 text=[lk]
+11:21:42.548   SetText2 hr=00000000
+11:21:42.560   RES hr=00000000 phr=00000000
+11:21:42.678 KeyDown wParam=32 code0=[lk]
+11:21:42.679 RequestEdit op=1 ctxNil=False
+11:21:42.679 Edit op=1 text=[加]
+11:21:42.680   RES hr=00000000 phr=00000000
+11:21:42.869 KeyDown wParam=87 code0=[]
+11:21:42.887 RequestEdit op=0 ctxNil=False
+11:21:42.888 Edit op=0 text=[w]
+11:21:42.888   GetSel hr=00000000 rangeNil=False
+11:21:42.888   StartComp hr=00000000 compNil=False
+11:21:42.888   SetText hr=00000000
+11:21:42.894   RES hr=00000000 phr=00000000
+11:21:42.964 KeyDown wParam=72 code0=[w]
+11:21:42.965 RequestEdit op=0 ctxNil=False
+11:21:42.966 Edit op=0 text=[wh]
+11:21:42.966   SetText2 hr=00000000
+11:21:42.980   RES hr=00000000 phr=00000000
+11:21:43.050 KeyDown wParam=32 code0=[wh]
+11:21:43.050 RequestEdit op=1 ctxNil=False
+11:21:43.050 Edit op=1 text=[个]
+11:21:43.052   RES hr=00000000 phr=00000000
+11:21:43.636 KeyDown wParam=65 code0=[]
+11:21:43.656 RequestEdit op=0 ctxNil=False
+11:21:43.657 Edit op=0 text=[a]
+11:21:43.657   GetSel hr=00000000 rangeNil=False
+11:21:43.657   StartComp hr=00000000 compNil=False
+11:21:43.657   SetText hr=00000000
+11:21:43.661   RES hr=00000000 phr=00000000
+11:21:43.763 KeyDown wParam=76 code0=[a]
+11:21:43.764 RequestEdit op=0 ctxNil=False
+11:21:43.764 Edit op=0 text=[al]
+11:21:43.764   SetText2 hr=00000000
+11:21:43.800   RES hr=00000000 phr=00000000
+11:21:43.881 KeyDown wParam=67 code0=[al]
+11:21:43.882 RequestEdit op=0 ctxNil=False
+11:21:43.882 Edit op=0 text=[alc]
+11:21:43.883   SetText2 hr=00000000
+11:21:43.913   RES hr=00000000 phr=00000000
+11:21:43.959 KeyDown wParam=69 code0=[alc]
+11:21:43.959 RequestEdit op=0 ctxNil=False
+11:21:43.959 Edit op=0 text=[alce]
+11:21:43.960   SetText2 hr=00000000
+11:21:43.962   RES hr=00000000 phr=00000000
+11:21:44.720 KeyDown wParam=32 code0=[alce]
+11:21:44.720 RequestEdit op=1 ctxNil=False
+11:21:44.721 Edit op=1 text=[功能]
+11:21:44.724   RES hr=00000000 phr=00000000
+11:21:45.040 KeyDown wParam=188 code0=[]
+11:21:47.772 KeyDown wParam=16 code0=[]
+11:21:49.082 KeyDown wParam=82 code0=[]
+11:21:49.123 RequestEdit op=0 ctxNil=False
+11:21:49.123 Edit op=0 text=[r]
+11:21:49.123   GetSel hr=00000000 rangeNil=False
+11:21:49.124   StartComp hr=00000000 compNil=False
+11:21:49.124   SetText hr=00000000
+11:21:49.138   RES hr=00000000 phr=00000000
+11:21:49.260 KeyDown wParam=80 code0=[r]
+11:21:49.263 RequestEdit op=0 ctxNil=False
+11:21:49.264 Edit op=0 text=[rp]
+11:21:49.265   SetText2 hr=00000000
+11:21:49.273   RES hr=00000000 phr=00000000
+11:21:49.335 KeyDown wParam=86 code0=[rp]
+11:21:49.335 RequestEdit op=0 ctxNil=False
+11:21:49.336 Edit op=0 text=[rpv]
+11:21:49.336   SetText2 hr=00000000
+11:21:49.339   RES hr=00000000 phr=00000000
+11:21:49.484 KeyDown wParam=32 code0=[rpv]
+11:21:49.485 RequestEdit op=1 ctxNil=False
+11:21:49.485 Edit op=1 text=[按]
+11:21:49.487   RES hr=00000000 phr=00000000
+11:21:57.115 KeyDown wParam=8 code0=[]
+11:21:58.312 KeyDown wParam=8 code0=[]
+11:21:58.940 KeyDown wParam=16 code0=[]
+11:21:59.114 KeyDown wParam=186 code0=[]
+11:21:59.931 KeyDown wParam=75 code0=[]
+11:21:59.940 RequestEdit op=0 ctxNil=False
+11:21:59.940 Edit op=0 text=[k]
+11:21:59.940   GetSel hr=00000000 rangeNil=False
+11:21:59.941   StartComp hr=00000000 compNil=False
+11:21:59.941   SetText hr=00000000
+11:21:59.945   RES hr=00000000 phr=00000000
+11:22:00.154 KeyDown wParam=32 code0=[k]
+11:22:00.154 RequestEdit op=1 ctxNil=False
+11:22:00.154 Edit op=1 text=[中]
+11:22:00.156   RES hr=00000000 phr=00000000
+11:22:00.836 KeyDown wParam=65 code0=[]
+11:22:00.864 RequestEdit op=0 ctxNil=False
+11:22:00.864 Edit op=0 text=[a]
+11:22:00.865   GetSel hr=00000000 rangeNil=False
+11:22:00.865   StartComp hr=00000000 compNil=False
+11:22:00.866   SetText hr=00000000
+11:22:00.873   RES hr=00000000 phr=00000000
+11:22:00.933 KeyDown wParam=77 code0=[a]
+11:22:00.934 RequestEdit op=0 ctxNil=False
+11:22:00.934 Edit op=0 text=[am]
+11:22:00.934   SetText2 hr=00000000
+11:22:00.937   RES hr=00000000 phr=00000000
+11:22:01.038 KeyDown wParam=68 code0=[am]
+11:22:01.039 RequestEdit op=0 ctxNil=False
+11:22:01.040 Edit op=0 text=[amd]
+11:22:01.040   SetText2 hr=00000000
+11:22:01.105   RES hr=00000000 phr=00000000
+11:22:01.127 KeyDown wParam=32 code0=[amd]
+11:22:01.127 RequestEdit op=1 ctxNil=False
+11:22:01.128 Edit op=1 text=[英]
+11:22:01.129   RES hr=00000000 phr=00000000
+11:22:01.433 KeyDown wParam=89 code0=[]
+11:22:01.451 RequestEdit op=0 ctxNil=False
+11:22:01.452 Edit op=0 text=[y]
+11:22:01.452   GetSel hr=00000000 rangeNil=False
+11:22:01.452   StartComp hr=00000000 compNil=False
+11:22:01.453   SetText hr=00000000
+11:22:01.457   RES hr=00000000 phr=00000000
+11:22:01.563 KeyDown wParam=89 code0=[y]
+11:22:01.565 RequestEdit op=0 ctxNil=False
+11:22:01.565 Edit op=0 text=[yy]
+11:22:01.565   SetText2 hr=00000000
+11:22:01.568   RES hr=00000000 phr=00000000
+11:22:01.624 KeyDown wParam=71 code0=[yy]
+11:22:01.624 RequestEdit op=0 ctxNil=False
+11:22:01.625 Edit op=0 text=[yyg]
+11:22:01.625   SetText2 hr=00000000
+11:22:01.656   RES hr=00000000 phr=00000000
+11:22:01.735 KeyDown wParam=89 code0=[yyg]
+11:22:01.735 RequestEdit op=0 ctxNil=False
+11:22:01.735 Edit op=0 text=[yygy]
+11:22:01.736   SetText2 hr=00000000
+11:22:01.738   RES hr=00000000 phr=00000000
+11:22:02.383 KeyDown wParam=32 code0=[yygy]
+11:22:02.384 RequestEdit op=1 ctxNil=False
+11:22:02.386 Edit op=1 text=[文]
+11:22:02.391   RES hr=00000000 phr=00000000
+11:22:02.586 KeyDown wParam=65 code0=[]
+11:22:02.624 RequestEdit op=0 ctxNil=False
+11:22:02.625 Edit op=0 text=[a]
+11:22:02.625   GetSel hr=00000000 rangeNil=False
+11:22:02.625   StartComp hr=00000000 compNil=False
+11:22:02.626   SetText hr=00000000
+11:22:02.630   RES hr=00000000 phr=00000000
+11:22:02.718 KeyDown wParam=86 code0=[a]
+11:22:02.718 RequestEdit op=0 ctxNil=False
+11:22:02.719 Edit op=0 text=[av]
+11:22:02.719   SetText2 hr=00000000
+11:22:02.743   RES hr=00000000 phr=00000000
+11:22:02.911 KeyDown wParam=82 code0=[av]
+11:22:02.912 RequestEdit op=0 ctxNil=False
+11:22:02.912 Edit op=0 text=[avr]
+11:22:02.912   SetText2 hr=00000000
+11:22:02.914   RES hr=00000000 phr=00000000
+11:22:03.007 KeyDown wParam=81 code0=[avr]
+11:22:03.007 RequestEdit op=0 ctxNil=False
+11:22:03.007 Edit op=0 text=[avrq]
+11:22:03.007   SetText2 hr=00000000
+11:22:03.009   RES hr=00000000 phr=00000000
+11:22:03.524 KeyDown wParam=32 code0=[avrq]
+11:22:03.525 RequestEdit op=1 ctxNil=False
+11:22:03.525 Edit op=1 text=[切换]
+11:22:03.526   RES hr=00000000 phr=00000000
+11:22:04.728 KeyDown wParam=81 code0=[]
+11:22:04.739 RequestEdit op=0 ctxNil=False
+11:22:04.740 Edit op=0 text=[q]
+11:22:04.740   GetSel hr=00000000 rangeNil=False
+11:22:04.740   StartComp hr=00000000 compNil=False
+11:22:04.741   SetText hr=00000000
+11:22:04.744   RES hr=00000000 phr=00000000
+11:22:04.896 KeyDown wParam=86 code0=[q]
+11:22:04.897 RequestEdit op=0 ctxNil=False
+11:22:04.897 Edit op=0 text=[qv]
+11:22:04.898   SetText2 hr=00000000
+11:22:04.909   RES hr=00000000 phr=00000000
+11:22:05.053 KeyDown wParam=70 code0=[qv]
+11:22:05.053 RequestEdit op=0 ctxNil=False
+11:22:05.054 Edit op=0 text=[qvf]
+11:22:05.054   SetText2 hr=00000000
+11:22:05.093   RES hr=00000000 phr=00000000
+11:22:05.212 KeyDown wParam=80 code0=[qvf]
+11:22:05.212 RequestEdit op=0 ctxNil=False
+11:22:05.213 Edit op=0 text=[qvfp]
+11:22:05.213   SetText2 hr=00000000
+11:22:05.214   RES hr=00000000 phr=00000000
+11:22:05.687 KeyDown wParam=32 code0=[qvfp]
+11:22:05.688 RequestEdit op=1 ctxNil=False
+11:22:05.689 Edit op=1 text=[键]
+11:22:05.693   RES hr=00000000 phr=00000000
+11:22:06.524 KeyDown wParam=13 code0=[]
+11:24:04.171 Activate tid=88
+11:24:04.677 AdviseKeyEventSink advised=True
+11:24:04.679 Set OPENCLOSE=1 hr=00000000
+11:24:14.123 TestKey wParam=75 eat=1
+11:24:14.123 KeyDown wParam=75 code0=[]
+11:24:14.132 RequestEdit op=0 ctxNil=False
+11:24:14.133 Edit op=0 text=[k]
+11:24:14.133   GetSel hr=00000000 rangeNil=False
+11:24:14.133   StartComp hr=00000000 compNil=False
+11:24:14.133   SetText hr=00000000
+11:24:14.150   RES hr=00000000 phr=00000000
+11:24:14.298 TestKey wParam=72 eat=1
+11:24:14.298 KeyDown wParam=72 code0=[k]
+11:24:14.301 RequestEdit op=0 ctxNil=False
+11:24:14.302 Edit op=0 text=[kh]
+11:24:14.302   SetText2 hr=00000000
+11:24:14.304   RES hr=00000000 phr=00000000
+11:24:14.473 TestKey wParam=86 eat=1
+11:24:14.473 KeyDown wParam=86 code0=[kh]
+11:24:14.473 RequestEdit op=0 ctxNil=False
+11:24:14.474 Edit op=0 text=[khv]
+11:24:14.474   SetText2 hr=00000000
+11:24:14.519   RES hr=00000000 phr=00000000
+11:24:15.027 TestKey wParam=32 eat=1
+11:24:15.027 KeyDown wParam=32 code0=[khv]
+11:24:15.028 RequestEdit op=1 ctxNil=False
+11:24:15.028 Edit op=1 text=[跟]
+11:24:15.029   RES hr=00000000 phr=00000000
+11:24:15.533 TestKey wParam=77 eat=1
+11:24:15.534 KeyDown wParam=77 code0=[]
+11:24:15.541 RequestEdit op=0 ctxNil=False
+11:24:15.542 Edit op=0 text=[m]
+11:24:15.542   GetSel hr=00000000 rangeNil=False
+11:24:15.542   StartComp hr=00000000 compNil=False
+11:24:15.542   SetText hr=00000000
+11:24:15.554   RES hr=00000000 phr=00000000
+11:24:15.635 TestKey wParam=87 eat=1
+11:24:15.636 KeyDown wParam=87 code0=[m]
+11:24:15.642 RequestEdit op=0 ctxNil=False
+11:24:15.642 Edit op=0 text=[mw]
+11:24:15.643   SetText2 hr=00000000
+11:24:15.659   RES hr=00000000 phr=00000000
+11:24:15.812 TestKey wParam=89 eat=1
+11:24:15.813 KeyDown wParam=89 code0=[mw]
+11:24:15.814 RequestEdit op=0 ctxNil=False
+11:24:15.814 Edit op=0 text=[mwy]
+11:24:15.814   SetText2 hr=00000000
+11:24:15.911   RES hr=00000000 phr=00000000
+11:24:16.448 TestKey wParam=32 eat=1
+11:24:16.449 KeyDown wParam=32 code0=[mwy]
+11:24:16.449 RequestEdit op=1 ctxNil=False
+11:24:16.450 Edit op=1 text=[崔]
+11:24:16.453   RES hr=00000000 phr=00000000
+11:24:18.800 TestKey wParam=89 eat=1
+11:24:18.802 KeyDown wParam=89 code0=[]
+11:24:18.812 RequestEdit op=0 ctxNil=False
+11:24:18.812 Edit op=0 text=[y]
+11:24:18.812   GetSel hr=00000000 rangeNil=False
+11:24:18.813   StartComp hr=00000000 compNil=False
+11:24:18.813   SetText hr=00000000
+11:24:18.815   RES hr=00000000 phr=00000000
+11:24:18.906 TestKey wParam=32 eat=1
+11:24:18.907 KeyDown wParam=32 code0=[y]
+11:24:18.908 RequestEdit op=1 ctxNil=False
+11:24:18.908 Edit op=1 text=[主]
+11:24:18.909   RES hr=00000000 phr=00000000
+11:24:19.123 TestKey wParam=87 eat=1
+11:24:19.123 KeyDown wParam=87 code0=[]
+11:24:19.135 RequestEdit op=0 ctxNil=False
+11:24:19.136 Edit op=0 text=[w]
+11:24:19.136   GetSel hr=00000000 rangeNil=False
+11:24:19.137   StartComp hr=00000000 compNil=False
+11:24:19.137   SetText hr=00000000
+11:24:19.140   RES hr=00000000 phr=00000000
+11:24:19.317 TestKey wParam=84 eat=1
+11:24:19.318 KeyDown wParam=84 code0=[w]
+11:24:19.319 RequestEdit op=0 ctxNil=False
+11:24:19.319 Edit op=0 text=[wt]
+11:24:19.319   SetText2 hr=00000000
+11:24:19.321   RES hr=00000000 phr=00000000
+11:24:19.510 TestKey wParam=70 eat=1
+11:24:19.511 KeyDown wParam=70 code0=[wt]
+11:24:19.511 RequestEdit op=0 ctxNil=False
+11:24:19.511 Edit op=0 text=[wtf]
+11:24:19.512   SetText2 hr=00000000
+11:24:19.531   RES hr=00000000 phr=00000000
+11:24:19.652 TestKey wParam=32 eat=1
+11:24:19.652 KeyDown wParam=32 code0=[wtf]
+11:24:19.652 RequestEdit op=1 ctxNil=False
+11:24:19.652 Edit op=1 text=[任]
+11:24:19.654   RES hr=00000000 phr=00000000
+11:24:20.364 TestKey wParam=82 eat=1
+11:24:20.365 KeyDown wParam=82 code0=[]
+11:24:20.375 RequestEdit op=0 ctxNil=False
+11:24:20.376 Edit op=0 text=[r]
+11:24:20.376   GetSel hr=00000000 rangeNil=False
+11:24:20.377   StartComp hr=00000000 compNil=False
+11:24:20.377   SetText hr=00000000
+11:24:20.380   RES hr=00000000 phr=00000000
+11:24:20.469 TestKey wParam=66 eat=1
+11:24:20.470 KeyDown wParam=66 code0=[r]
+11:24:20.470 RequestEdit op=0 ctxNil=False
+11:24:20.471 Edit op=0 text=[rb]
+11:24:20.472   SetText2 hr=00000000
+11:24:20.474   RES hr=00000000 phr=00000000
+11:24:20.600 TestKey wParam=84 eat=1
+11:24:20.600 KeyDown wParam=84 code0=[rb]
+11:24:20.601 RequestEdit op=0 ctxNil=False
+11:24:20.601 Edit op=0 text=[rbt]
+11:24:20.601   SetText2 hr=00000000
+11:24:20.619   RES hr=00000000 phr=00000000
+11:24:20.802 TestKey wParam=70 eat=1
+11:24:20.802 KeyDown wParam=70 code0=[rbt]
+11:24:20.803 RequestEdit op=0 ctxNil=False
+11:24:20.803 Edit op=0 text=[rbtf]
+11:24:20.803   SetText2 hr=00000000
+11:24:20.805   RES hr=00000000 phr=00000000
+11:24:21.286 TestKey wParam=8 eat=1
+11:24:21.286 KeyDown wParam=8 code0=[rbtf]
+11:24:21.287 RequestEdit op=0 ctxNil=False
+11:24:21.287 Edit op=0 text=[rbt]
+11:24:21.288   SetText2 hr=00000000
+11:24:21.292   RES hr=00000000 phr=00000000
+11:24:21.433 TestKey wParam=8 eat=1
+11:24:21.435 KeyDown wParam=8 code0=[rbt]
+11:24:21.435 RequestEdit op=0 ctxNil=False
+11:24:21.435 Edit op=0 text=[rb]
+11:24:21.435   SetText2 hr=00000000
+11:24:21.436   RES hr=00000000 phr=00000000
+11:24:21.583 TestKey wParam=8 eat=1
+11:24:21.584 KeyDown wParam=8 code0=[rb]
+11:24:21.615 RequestEdit op=0 ctxNil=False
+11:24:21.615 Edit op=0 text=[r]
+11:24:21.615   SetText2 hr=00000000
+11:24:21.618   RES hr=00000000 phr=00000000
+11:24:21.731 TestKey wParam=8 eat=1
+11:24:21.731 KeyDown wParam=8 code0=[r]
+11:24:21.732 RequestEdit op=2 ctxNil=False
+11:24:21.732 Edit op=2 text=[]
+11:24:21.733   RES hr=00000000 phr=00000000
+11:24:22.306 TestKey wParam=81 eat=1
+11:24:22.306 KeyDown wParam=81 code0=[]
+11:24:22.324 RequestEdit op=0 ctxNil=False
+11:24:22.325 Edit op=0 text=[q]
+11:24:22.325   GetSel hr=00000000 rangeNil=False
+11:24:22.325   StartComp hr=00000000 compNil=False
+11:24:22.326   SetText hr=00000000
+11:24:22.329   RES hr=00000000 phr=00000000
+11:24:22.700 TestKey wParam=8 eat=1
+11:24:22.701 KeyDown wParam=8 code0=[q]
+11:24:22.702 RequestEdit op=2 ctxNil=False
+11:24:22.702 Edit op=2 text=[]
+11:24:22.703   RES hr=00000000 phr=00000000
+11:24:22.982 TestKey wParam=89 eat=1
+11:24:22.982 KeyDown wParam=89 code0=[]
+11:24:22.993 RequestEdit op=0 ctxNil=False
+11:24:22.993 Edit op=0 text=[y]
+11:24:22.993   GetSel hr=00000000 rangeNil=False
+11:24:22.993   StartComp hr=00000000 compNil=False
+11:24:22.994   SetText hr=00000000
+11:24:22.997   RES hr=00000000 phr=00000000
+11:24:23.076 TestKey wParam=71 eat=1
+11:24:23.076 KeyDown wParam=71 code0=[y]
+11:24:23.077 RequestEdit op=0 ctxNil=False
+11:24:23.077 Edit op=0 text=[yg]
+11:24:23.078   SetText2 hr=00000000
+11:24:23.080   RES hr=00000000 phr=00000000
+11:24:23.154 TestKey wParam=69 eat=1
+11:24:23.155 KeyDown wParam=69 code0=[yg]
+11:24:23.155 RequestEdit op=0 ctxNil=False
+11:24:23.155 Edit op=0 text=[yge]
+11:24:23.155   SetText2 hr=00000000
+11:24:23.179   RES hr=00000000 phr=00000000
+11:24:23.274 TestKey wParam=32 eat=1
+11:24:23.275 KeyDown wParam=32 code0=[yge]
+11:24:23.275 RequestEdit op=1 ctxNil=False
+11:24:23.275 Edit op=1 text=[请]
+11:24:23.276   RES hr=00000000 phr=00000000
+11:24:23.548 TestKey wParam=70 eat=1
+11:24:23.549 KeyDown wParam=70 code0=[]
+11:24:23.571 RequestEdit op=0 ctxNil=False
+11:24:23.571 Edit op=0 text=[f]
+11:24:23.573   GetSel hr=00000000 rangeNil=False
+11:24:23.573   StartComp hr=00000000 compNil=False
+11:24:23.573   SetText hr=00000000
+11:24:23.576   RES hr=00000000 phr=00000000
+11:24:23.672 TestKey wParam=80 eat=1
+11:24:23.673 KeyDown wParam=80 code0=[f]
+11:24:23.674 RequestEdit op=0 ctxNil=False
+11:24:23.675 Edit op=0 text=[fp]
+11:24:23.675   SetText2 hr=00000000
+11:24:23.677   RES hr=00000000 phr=00000000
+11:24:23.742 TestKey wParam=32 eat=1
+11:24:23.743 KeyDown wParam=32 code0=[fp]
+11:24:23.743 RequestEdit op=1 ctxNil=False
+11:24:23.744 Edit op=1 text=[过]
+11:24:23.745   RES hr=00000000 phr=00000000
+11:24:24.083 TestKey wParam=87 eat=1
+11:24:24.084 KeyDown wParam=87 code0=[]
+11:24:24.101 RequestEdit op=0 ctxNil=False
+11:24:24.102 Edit op=0 text=[w]
+11:24:24.102   GetSel hr=00000000 rangeNil=False
+11:24:24.102   StartComp hr=00000000 compNil=False
+11:24:24.103   SetText hr=00000000
+11:24:24.106   RES hr=00000000 phr=00000000
+11:24:24.233 TestKey wParam=78 eat=1
+11:24:24.233 KeyDown wParam=78 code0=[w]
+11:24:24.234 RequestEdit op=0 ctxNil=False
+11:24:24.235 Edit op=0 text=[wn]
+11:24:24.235   SetText2 hr=00000000
+11:24:24.243   RES hr=00000000 phr=00000000
+11:24:24.390 TestKey wParam=72 eat=1
+11:24:24.391 KeyDown wParam=72 code0=[wn]
+11:24:24.391 RequestEdit op=0 ctxNil=False
+11:24:24.391 Edit op=0 text=[wnh]
+11:24:24.392   SetText2 hr=00000000
+11:24:24.437   RES hr=00000000 phr=00000000
+11:24:24.837 TestKey wParam=32 eat=1
+11:24:24.837 KeyDown wParam=32 code0=[wnh]
+11:24:24.838 RequestEdit op=1 ctxNil=False
+11:24:24.838 Edit op=1 text=[假]
+11:24:24.839   RES hr=00000000 phr=00000000
+11:24:25.091 TestKey wParam=66 eat=1
+11:24:25.092 KeyDown wParam=66 code0=[]
+11:24:25.109 RequestEdit op=0 ctxNil=False
+11:24:25.110 Edit op=0 text=[b]
+11:24:25.111   GetSel hr=00000000 rangeNil=False
+11:24:25.112   StartComp hr=00000000 compNil=False
+11:24:25.113   SetText hr=00000000
+11:24:25.119   RES hr=00000000 phr=00000000
+11:24:25.187 TestKey wParam=32 eat=1
+11:24:25.187 KeyDown wParam=32 code0=[b]
+11:24:25.187 RequestEdit op=1 ctxNil=False
+11:24:25.188 Edit op=1 text=[了]
+11:24:25.189   RES hr=00000000 phr=00000000
+11:24:25.631 TestKey wParam=190 eat=0
+11:24:30.473 TestKey wParam=13 eat=0
+11:25:08.086 TestKey wParam=75 eat=1
+11:25:08.086 KeyDown wParam=75 code0=[]
+11:25:08.095 RequestEdit op=0 ctxNil=False
+11:25:08.095 Edit op=0 text=[k]
+11:25:08.095   GetSel hr=00000000 rangeNil=False
+11:25:08.096   StartComp hr=00000000 compNil=False
+11:25:08.096   SetText hr=00000000
+11:25:08.099   RES hr=00000000 phr=00000000
+11:25:08.367 TestKey wParam=81 eat=1
+11:25:08.367 KeyDown wParam=81 code0=[k]
+11:25:08.367 RequestEdit op=0 ctxNil=False
+11:25:08.368 Edit op=0 text=[kq]
+11:25:08.368   SetText2 hr=00000000
+11:25:08.386   RES hr=00000000 phr=00000000
+11:25:08.517 TestKey wParam=73 eat=1
+11:25:08.518 KeyDown wParam=73 code0=[kq]
+11:25:08.518 RequestEdit op=0 ctxNil=False
+11:25:08.518 Edit op=0 text=[kqi]
+11:25:08.519   SetText2 hr=00000000
+11:25:08.524   RES hr=00000000 phr=00000000
+11:25:09.027 TestKey wParam=32 eat=1
+11:25:09.027 KeyDown wParam=32 code0=[kqi]
+11:25:09.027 RequestEdit op=1 ctxNil=False
+11:25:09.027 Edit op=1 text=[史]
+11:25:09.028   RES hr=00000000 phr=00000000
+11:25:10.000 TestKey wParam=13 eat=0
+11:25:10.757 TestKey wParam=74 eat=1
+11:25:10.758 KeyDown wParam=74 code0=[]
+11:25:10.764 RequestEdit op=0 ctxNil=False
+11:25:10.764 Edit op=0 text=[j]
+11:25:10.764   GetSel hr=00000000 rangeNil=False
+11:25:10.765   StartComp hr=00000000 compNil=False
+11:25:10.765   SetText hr=00000000
+11:25:10.767   RES hr=00000000 phr=00000000
+11:25:10.869 TestKey wParam=69 eat=1
+11:25:10.870 KeyDown wParam=69 code0=[j]
+11:25:10.870 RequestEdit op=0 ctxNil=False
+11:25:10.871 Edit op=0 text=[je]
+11:25:10.871   SetText2 hr=00000000
+11:25:10.872   RES hr=00000000 phr=00000000
+11:25:10.969 TestKey wParam=32 eat=1
+11:25:10.969 KeyDown wParam=32 code0=[je]
+11:25:10.969 RequestEdit op=1 ctxNil=False
+11:25:10.969 Edit op=1 text=[明]
+11:25:10.970   RES hr=00000000 phr=00000000
+11:25:11.104 TestKey wParam=71 eat=1
+11:25:11.104 KeyDown wParam=71 code0=[]
+11:25:11.115 RequestEdit op=0 ctxNil=False
+11:25:11.115 Edit op=0 text=[g]
+11:25:11.115   GetSel hr=00000000 rangeNil=False
+11:25:11.116   StartComp hr=00000000 compNil=False
+11:25:11.116   SetText hr=00000000
+11:25:11.126   RES hr=00000000 phr=00000000
+11:25:11.217 TestKey wParam=68 eat=1
+11:25:11.217 KeyDown wParam=68 code0=[g]
+11:25:11.218 RequestEdit op=0 ctxNil=False
+11:25:11.218 Edit op=0 text=[gd]
+11:25:11.218   SetText2 hr=00000000
+11:25:11.219   RES hr=00000000 phr=00000000
+11:25:11.320 TestKey wParam=32 eat=1
+11:25:11.320 KeyDown wParam=32 code0=[gd]
+11:25:11.321 RequestEdit op=1 ctxNil=False
+11:25:11.321 Edit op=1 text=[天]
+11:25:11.322   RES hr=00000000 phr=00000000
+11:25:11.863 TestKey wParam=71 eat=1
+11:25:11.864 KeyDown wParam=71 code0=[]
+11:25:11.873 RequestEdit op=0 ctxNil=False
+11:25:11.874 Edit op=0 text=[g]
+11:25:11.874   GetSel hr=00000000 rangeNil=False
+11:25:11.874   StartComp hr=00000000 compNil=False
+11:25:11.874   SetText hr=00000000
+11:25:11.877   RES hr=00000000 phr=00000000
+11:25:11.994 TestKey wParam=72 eat=1
+11:25:11.994 KeyDown wParam=72 code0=[g]
+11:25:11.995 RequestEdit op=0 ctxNil=False
+11:25:11.995 Edit op=0 text=[gh]
+11:25:11.996   SetText2 hr=00000000
+11:25:12.003   RES hr=00000000 phr=00000000
+11:25:12.039 TestKey wParam=32 eat=1
+11:25:12.040 KeyDown wParam=32 code0=[gh]
+11:25:12.040 RequestEdit op=1 ctxNil=False
+11:25:12.040 Edit op=1 text=[下]
+11:25:12.042   RES hr=00000000 phr=00000000
+11:25:12.169 TestKey wParam=84 eat=1
+11:25:12.169 KeyDown wParam=84 code0=[]
+11:25:12.187 RequestEdit op=0 ctxNil=False
+11:25:12.188 Edit op=0 text=[t]
+11:25:12.188   GetSel hr=00000000 rangeNil=False
+11:25:12.188   StartComp hr=00000000 compNil=False
+11:25:12.189   SetText hr=00000000
+11:25:12.192   RES hr=00000000 phr=00000000
+11:25:12.350 TestKey wParam=70 eat=1
+11:25:12.350 KeyDown wParam=70 code0=[t]
+11:25:12.353 RequestEdit op=0 ctxNil=False
+11:25:12.353 Edit op=0 text=[tf]
+11:25:12.354   SetText2 hr=00000000
+11:25:12.357   RES hr=00000000 phr=00000000
+11:25:12.430 TestKey wParam=74 eat=1
+11:25:12.432 KeyDown wParam=74 code0=[tf]
+11:25:12.433 RequestEdit op=0 ctxNil=False
+11:25:12.434 Edit op=0 text=[tfj]
+11:25:12.435   SetText2 hr=00000000
+11:25:12.481   RES hr=00000000 phr=00000000
+11:25:12.508 TestKey wParam=32 eat=1
+11:25:12.509 KeyDown wParam=32 code0=[tfj]
+11:25:12.509 RequestEdit op=1 ctxNil=False
+11:25:12.509 Edit op=1 text=[午]
+11:25:12.512   RES hr=00000000 phr=00000000
+11:25:12.609 TestKey wParam=82 eat=1
+11:25:12.609 KeyDown wParam=82 code0=[]
+11:25:12.635 RequestEdit op=0 ctxNil=False
+11:25:12.635 Edit op=0 text=[r]
+11:25:12.636   GetSel hr=00000000 rangeNil=False
+11:25:12.636   StartComp hr=00000000 compNil=False
+11:25:12.636   SetText hr=00000000
+11:25:12.638   RES hr=00000000 phr=00000000
+11:25:12.715 TestKey wParam=32 eat=1
+11:25:12.716 KeyDown wParam=32 code0=[r]
+11:25:12.717 RequestEdit op=1 ctxNil=False
+11:25:12.718 Edit op=1 text=[的]
+11:25:12.722   RES hr=00000000 phr=00000000
+11:25:13.370 TestKey wParam=87 eat=1
+11:25:13.370 KeyDown wParam=87 code0=[]
+11:25:13.382 RequestEdit op=0 ctxNil=False
+11:25:13.382 Edit op=0 text=[w]
+11:25:13.383   GetSel hr=00000000 rangeNil=False
+11:25:13.383   StartComp hr=00000000 compNil=False
+11:25:13.383   SetText hr=00000000
+11:25:13.386   RES hr=00000000 phr=00000000
+11:25:13.468 TestKey wParam=70 eat=1
+11:25:13.468 KeyDown wParam=70 code0=[w]
+11:25:13.470 RequestEdit op=0 ctxNil=False
+11:25:13.471 Edit op=0 text=[wf]
+11:25:13.471   SetText2 hr=00000000
+11:25:13.474   RES hr=00000000 phr=00000000
+11:25:13.667 TestKey wParam=67 eat=1
+11:25:13.667 KeyDown wParam=67 code0=[wf]
+11:25:13.668 RequestEdit op=0 ctxNil=False
+11:25:13.668 Edit op=0 text=[wfc]
+11:25:13.668   SetText2 hr=00000000
+11:25:13.687   RES hr=00000000 phr=00000000
+11:25:13.758 TestKey wParam=32 eat=1
+11:25:13.759 KeyDown wParam=32 code0=[wfc]
+11:25:13.759 RequestEdit op=1 ctxNil=False
+11:25:13.759 Edit op=1 text=[会]
+11:25:13.761   RES hr=00000000 phr=00000000
+11:25:13.957 TestKey wParam=188 eat=0
+11:25:14.112 TestKey wParam=81 eat=1
+11:25:14.112 KeyDown wParam=81 code0=[]
+11:25:14.126 RequestEdit op=0 ctxNil=False
+11:25:14.126 Edit op=0 text=[q]
+11:25:14.126   GetSel hr=00000000 rangeNil=False
+11:25:14.126   StartComp hr=00000000 compNil=False
+11:25:14.127   SetText hr=00000000
+11:25:14.130   RES hr=00000000 phr=00000000
+11:25:14.246 TestKey wParam=32 eat=1
+11:25:14.247 KeyDown wParam=32 code0=[q]
+11:25:14.247 RequestEdit op=1 ctxNil=False
+11:25:14.247 Edit op=1 text=[我]
+11:25:14.249   RES hr=00000000 phr=00000000
+11:25:14.555 TestKey wParam=87 eat=1
+11:25:14.556 KeyDown wParam=87 code0=[]
+11:25:14.577 RequestEdit op=0 ctxNil=False
+11:25:14.578 Edit op=0 text=[w]
+11:25:14.578   GetSel hr=00000000 rangeNil=False
+11:25:14.579   StartComp hr=00000000 compNil=False
+11:25:14.579   SetText hr=00000000
+11:25:14.584   RES hr=00000000 phr=00000000
+11:25:14.731 TestKey wParam=86 eat=1
+11:25:14.732 KeyDown wParam=86 code0=[w]
+11:25:14.733 RequestEdit op=0 ctxNil=False
+11:25:14.734 Edit op=0 text=[wv]
+11:25:14.734   SetText2 hr=00000000
+11:25:14.737   RES hr=00000000 phr=00000000
+11:25:14.888 TestKey wParam=75 eat=1
+11:25:14.889 KeyDown wParam=75 code0=[wv]
+11:25:14.889 RequestEdit op=0 ctxNil=False
+11:25:14.890 Edit op=0 text=[wvk]
+11:25:14.890   SetText2 hr=00000000
+11:25:14.927   RES hr=00000000 phr=00000000
+11:25:14.975 TestKey wParam=76 eat=1
+11:25:14.975 KeyDown wParam=76 code0=[wvk]
+11:25:14.976 RequestEdit op=0 ctxNil=False
+11:25:14.976 Edit op=0 text=[wvkl]
+11:25:14.977   SetText2 hr=00000000
+11:25:14.980   RES hr=00000000 phr=00000000
+11:25:15.796 TestKey wParam=32 eat=1
+11:25:15.797 KeyDown wParam=32 code0=[wvkl]
+11:25:15.797 RequestEdit op=1 ctxNil=False
+11:25:15.797 Edit op=1 text=[分别]
+11:25:15.798   RES hr=00000000 phr=00000000
+11:25:17.102 TestKey wParam=8 eat=0
+11:25:17.278 TestKey wParam=8 eat=0
+11:25:17.802 TestKey wParam=75 eat=1
+11:25:17.803 KeyDown wParam=75 code0=[]
+11:25:17.828 RequestEdit op=0 ctxNil=False
+11:25:17.828 Edit op=0 text=[k]
+11:25:17.828   GetSel hr=00000000 rangeNil=False
+11:25:17.829   StartComp hr=00000000 compNil=False
+11:25:17.829   SetText hr=00000000
+11:25:17.832   RES hr=00000000 phr=00000000
+11:25:17.959 TestKey wParam=72 eat=1
+11:25:17.959 KeyDown wParam=72 code0=[k]
+11:25:17.964 RequestEdit op=0 ctxNil=False
+11:25:17.964 Edit op=0 text=[kh]
+11:25:17.964   SetText2 hr=00000000
+11:25:17.966   RES hr=00000000 phr=00000000
+11:25:18.107 TestKey wParam=86 eat=1
+11:25:18.108 KeyDown wParam=86 code0=[kh]
+11:25:18.109 RequestEdit op=0 ctxNil=False
+11:25:18.110 Edit op=0 text=[khv]
+11:25:18.110   SetText2 hr=00000000
+11:25:18.117   RES hr=00000000 phr=00000000
+11:25:18.188 TestKey wParam=32 eat=1
+11:25:18.189 KeyDown wParam=32 code0=[khv]
+11:25:18.189 RequestEdit op=1 ctxNil=False
+11:25:18.189 Edit op=1 text=[跟]
+11:25:18.192   RES hr=00000000 phr=00000000
+11:25:18.593 TestKey wParam=77 eat=1
+11:25:18.593 KeyDown wParam=77 code0=[]
+11:25:18.601 RequestEdit op=0 ctxNil=False
+11:25:18.601 Edit op=0 text=[m]
+11:25:18.602   GetSel hr=00000000 rangeNil=False
+11:25:18.602   StartComp hr=00000000 compNil=False
+11:25:18.602   SetText hr=00000000
+11:25:18.604   RES hr=00000000 phr=00000000
+11:25:18.713 TestKey wParam=87 eat=1
+11:25:18.713 KeyDown wParam=87 code0=[m]
+11:25:18.714 RequestEdit op=0 ctxNil=False
+11:25:18.714 Edit op=0 text=[mw]
+11:25:18.714   SetText2 hr=00000000
+11:25:18.716   RES hr=00000000 phr=00000000
+11:25:18.855 TestKey wParam=89 eat=1
+11:25:18.855 KeyDown wParam=89 code0=[mw]
+11:25:18.856 RequestEdit op=0 ctxNil=False
+11:25:18.857 Edit op=0 text=[mwy]
+11:25:18.857   SetText2 hr=00000000
+11:25:18.861   RES hr=00000000 phr=00000000
+11:25:18.988 TestKey wParam=32 eat=1
+11:25:18.988 KeyDown wParam=32 code0=[mwy]
+11:25:18.989 RequestEdit op=1 ctxNil=False
+11:25:18.989 Edit op=1 text=[崔]
+11:25:18.991   RES hr=00000000 phr=00000000
+11:25:19.241 TestKey wParam=89 eat=1
+11:25:19.242 KeyDown wParam=89 code0=[]
+11:25:19.261 RequestEdit op=0 ctxNil=False
+11:25:19.261 Edit op=0 text=[y]
+11:25:19.261   GetSel hr=00000000 rangeNil=False
+11:25:19.261   StartComp hr=00000000 compNil=False
+11:25:19.262   SetText hr=00000000
+11:25:19.265   RES hr=00000000 phr=00000000
+11:25:19.365 TestKey wParam=32 eat=1
+11:25:19.365 KeyDown wParam=32 code0=[y]
+11:25:19.365 RequestEdit op=1 ctxNil=False
+11:25:19.366 Edit op=1 text=[主]
+11:25:19.368   RES hr=00000000 phr=00000000
+11:25:19.582 TestKey wParam=87 eat=1
+11:25:19.582 KeyDown wParam=87 code0=[]
+11:25:19.601 RequestEdit op=0 ctxNil=False
+11:25:19.601 Edit op=0 text=[w]
+11:25:19.602   GetSel hr=00000000 rangeNil=False
+11:25:19.602   StartComp hr=00000000 compNil=False
+11:25:19.603   SetText hr=00000000
+11:25:19.606   RES hr=00000000 phr=00000000
+11:25:19.732 TestKey wParam=84 eat=1
+11:25:19.733 KeyDown wParam=84 code0=[w]
+11:25:19.734 RequestEdit op=0 ctxNil=False
+11:25:19.734 Edit op=0 text=[wt]
+11:25:19.734   SetText2 hr=00000000
+11:25:19.737   RES hr=00000000 phr=00000000
+11:25:19.933 TestKey wParam=70 eat=1
+11:25:19.935 KeyDown wParam=70 code0=[wt]
+11:25:19.936 RequestEdit op=0 ctxNil=False
+11:25:19.936 Edit op=0 text=[wtf]
+11:25:19.937   SetText2 hr=00000000
+11:25:19.941   RES hr=00000000 phr=00000000
+11:25:20.049 TestKey wParam=32 eat=1
+11:25:20.049 KeyDown wParam=32 code0=[wtf]
+11:25:20.050 RequestEdit op=1 ctxNil=False
+11:25:20.050 Edit op=1 text=[任]
+11:25:20.051   RES hr=00000000 phr=00000000
+11:25:20.365 TestKey wParam=82 eat=1
+11:25:20.365 KeyDown wParam=82 code0=[]
+11:25:20.383 RequestEdit op=0 ctxNil=False
+11:25:20.383 Edit op=0 text=[r]
+11:25:20.383   GetSel hr=00000000 rangeNil=False
+11:25:20.384   StartComp hr=00000000 compNil=False
+11:25:20.384   SetText hr=00000000
+11:25:20.387   RES hr=00000000 phr=00000000
+11:25:20.496 TestKey wParam=66 eat=1
+11:25:20.496 KeyDown wParam=66 code0=[r]
+11:25:20.497 RequestEdit op=0 ctxNil=False
+11:25:20.497 Edit op=0 text=[rb]
+11:25:20.497   SetText2 hr=00000000
+11:25:20.499   RES hr=00000000 phr=00000000
+11:25:20.590 TestKey wParam=84 eat=1
+11:25:20.591 KeyDown wParam=84 code0=[rb]
+11:25:20.591 RequestEdit op=0 ctxNil=False
+11:25:20.592 Edit op=0 text=[rbt]
+11:25:20.592   SetText2 hr=00000000
+11:25:20.595   RES hr=00000000 phr=00000000
+11:25:20.774 TestKey wParam=70 eat=1
+11:25:20.775 KeyDown wParam=70 code0=[rbt]
+11:25:20.776 RequestEdit op=0 ctxNil=False
+11:25:20.776 Edit op=0 text=[rbtf]
+11:25:20.776   SetText2 hr=00000000
+11:25:20.778   RES hr=00000000 phr=00000000
+11:25:22.280 TestKey wParam=8 eat=1
+11:25:22.281 KeyDown wParam=8 code0=[rbtf]
+11:25:22.281 RequestEdit op=0 ctxNil=False
+11:25:22.281 Edit op=0 text=[rbt]
+11:25:22.282   SetText2 hr=00000000
+11:25:22.283   RES hr=00000000 phr=00000000
+11:25:22.429 TestKey wParam=8 eat=1
+11:25:22.429 KeyDown wParam=8 code0=[rbt]
+11:25:22.430 RequestEdit op=0 ctxNil=False
+11:25:22.430 Edit op=0 text=[rb]
+11:25:22.430   SetText2 hr=00000000
+11:25:22.432   RES hr=00000000 phr=00000000
+11:25:22.569 TestKey wParam=8 eat=1
+11:25:22.569 KeyDown wParam=8 code0=[rb]
+11:25:22.584 RequestEdit op=0 ctxNil=False
+11:25:22.584 Edit op=0 text=[r]
+11:25:22.585   SetText2 hr=00000000
+11:25:22.586   RES hr=00000000 phr=00000000
+11:25:22.735 TestKey wParam=8 eat=1
+11:25:22.736 KeyDown wParam=8 code0=[r]
+11:25:22.736 RequestEdit op=2 ctxNil=False
+11:25:22.736 Edit op=2 text=[]
+11:25:22.737   RES hr=00000000 phr=00000000
+11:25:23.619 TestKey wParam=89 eat=1
+11:25:23.620 KeyDown wParam=89 code0=[]
+11:25:23.647 RequestEdit op=0 ctxNil=False
+11:25:23.647 Edit op=0 text=[y]
+11:25:23.647   GetSel hr=00000000 rangeNil=False
+11:25:23.647   StartComp hr=00000000 compNil=False
+11:25:23.648   SetText hr=00000000
+11:25:23.650   RES hr=00000000 phr=00000000
+11:25:23.758 TestKey wParam=71 eat=1
+11:25:23.759 KeyDown wParam=71 code0=[y]
+11:25:23.761 RequestEdit op=0 ctxNil=False
+11:25:23.761 Edit op=0 text=[yg]
+11:25:23.761   SetText2 hr=00000000
+11:25:23.766   RES hr=00000000 phr=00000000
+11:25:23.827 TestKey wParam=69 eat=1
+11:25:23.827 KeyDown wParam=69 code0=[yg]
+11:25:23.827 RequestEdit op=0 ctxNil=False
+11:25:23.828 Edit op=0 text=[yge]
+11:25:23.828   SetText2 hr=00000000
+11:25:23.830   RES hr=00000000 phr=00000000
+11:25:23.966 TestKey wParam=32 eat=1
+11:25:23.967 KeyDown wParam=32 code0=[yge]
+11:25:23.967 RequestEdit op=1 ctxNil=False
+11:25:23.967 Edit op=1 text=[请]
+11:25:23.968   RES hr=00000000 phr=00000000
+11:25:24.130 TestKey wParam=70 eat=1
+11:25:24.131 KeyDown wParam=70 code0=[]
+11:25:24.144 RequestEdit op=0 ctxNil=False
+11:25:24.145 Edit op=0 text=[f]
+11:25:24.145   GetSel hr=00000000 rangeNil=False
+11:25:24.145   StartComp hr=00000000 compNil=False
+11:25:24.145   SetText hr=00000000
+11:25:24.148   RES hr=00000000 phr=00000000
+11:25:24.270 TestKey wParam=80 eat=1
+11:25:24.270 KeyDown wParam=80 code0=[f]
+11:25:24.272 RequestEdit op=0 ctxNil=False
+11:25:24.272 Edit op=0 text=[fp]
+11:25:24.272   SetText2 hr=00000000
+11:25:24.274   RES hr=00000000 phr=00000000
+11:25:24.324 TestKey wParam=32 eat=1
+11:25:24.325 KeyDown wParam=32 code0=[fp]
+11:25:24.325 RequestEdit op=1 ctxNil=False
+11:25:24.325 Edit op=1 text=[过]
+11:25:24.326   RES hr=00000000 phr=00000000
+11:25:24.494 TestKey wParam=87 eat=1
+11:25:24.495 KeyDown wParam=87 code0=[]
+11:25:24.507 RequestEdit op=0 ctxNil=False
+11:25:24.508 Edit op=0 text=[w]
+11:25:24.508   GetSel hr=00000000 rangeNil=False
+11:25:24.509   StartComp hr=00000000 compNil=False
+11:25:24.509   SetText hr=00000000
+11:25:24.511   RES hr=00000000 phr=00000000
+11:25:24.617 TestKey wParam=78 eat=1
+11:25:24.618 KeyDown wParam=78 code0=[w]
+11:25:24.618 RequestEdit op=0 ctxNil=False
+11:25:24.619 Edit op=0 text=[wn]
+11:25:24.619   SetText2 hr=00000000
+11:25:24.621   RES hr=00000000 phr=00000000
+11:25:24.819 TestKey wParam=72 eat=1
+11:25:24.820 KeyDown wParam=72 code0=[wn]
+11:25:24.820 RequestEdit op=0 ctxNil=False
+11:25:24.820 Edit op=0 text=[wnh]
+11:25:24.820   SetText2 hr=00000000
+11:25:24.822   RES hr=00000000 phr=00000000
+11:25:25.224 TestKey wParam=32 eat=1
+11:25:25.224 KeyDown wParam=32 code0=[wnh]
+11:25:25.225 RequestEdit op=1 ctxNil=False
+11:25:25.225 Edit op=1 text=[假]
+11:25:25.228   RES hr=00000000 phr=00000000
+11:25:25.484 TestKey wParam=66 eat=1
+11:25:25.485 KeyDown wParam=66 code0=[]
+11:25:25.494 RequestEdit op=0 ctxNil=False
+11:25:25.494 Edit op=0 text=[b]
+11:25:25.495   GetSel hr=00000000 rangeNil=False
+11:25:25.495   StartComp hr=00000000 compNil=False
+11:25:25.496   SetText hr=00000000
+11:25:25.501   RES hr=00000000 phr=00000000
+11:25:25.581 TestKey wParam=32 eat=1
+11:25:25.582 KeyDown wParam=32 code0=[b]
+11:25:25.582 RequestEdit op=1 ctxNil=False
+11:25:25.582 Edit op=1 text=[了]
+11:25:25.583   RES hr=00000000 phr=00000000
+11:25:27.193 TestKey wParam=188 eat=0
+11:25:31.367 TestKey wParam=74 eat=1
+11:25:31.368 KeyDown wParam=74 code0=[]
+11:25:31.374 RequestEdit op=0 ctxNil=False
+11:25:31.375 Edit op=0 text=[j]
+11:25:31.375   GetSel hr=00000000 rangeNil=False
+11:25:31.375   StartComp hr=00000000 compNil=False
+11:25:31.375   SetText hr=00000000
+11:25:31.379   RES hr=00000000 phr=00000000
+11:25:31.515 TestKey wParam=71 eat=1
+11:25:31.516 KeyDown wParam=71 code0=[j]
+11:25:31.518 RequestEdit op=0 ctxNil=False
+11:25:31.518 Edit op=0 text=[jg]
+11:25:31.519   SetText2 hr=00000000
+11:25:31.523   RES hr=00000000 phr=00000000
+11:25:31.629 TestKey wParam=69 eat=1
+11:25:31.629 KeyDown wParam=69 code0=[jg]
+11:25:31.630 RequestEdit op=0 ctxNil=False
+11:25:31.630 Edit op=0 text=[jge]
+11:25:31.630   SetText2 hr=00000000
+11:25:31.662   RES hr=00000000 phr=00000000
+11:25:31.682 TestKey wParam=32 eat=1
+11:25:31.682 KeyDown wParam=32 code0=[jge]
+11:25:31.682 RequestEdit op=1 ctxNil=False
+11:25:31.683 Edit op=1 text=[晴]
+11:25:31.684   RES hr=00000000 phr=00000000
+11:25:31.871 TestKey wParam=71 eat=1
+11:25:31.871 KeyDown wParam=71 code0=[]
+11:25:31.884 RequestEdit op=0 ctxNil=False
+11:25:31.884 Edit op=0 text=[g]
+11:25:31.884   GetSel hr=00000000 rangeNil=False
+11:25:31.884   StartComp hr=00000000 compNil=False
+11:25:31.885   SetText hr=00000000
+11:25:31.887   RES hr=00000000 phr=00000000
+11:25:32.064 TestKey wParam=68 eat=1
+11:25:32.064 KeyDown wParam=68 code0=[g]
+11:25:32.065 RequestEdit op=0 ctxNil=False
+11:25:32.065 Edit op=0 text=[gd]
+11:25:32.066   SetText2 hr=00000000
+11:25:32.068   RES hr=00000000 phr=00000000
+11:25:32.422 TestKey wParam=8 eat=1
+11:25:32.422 KeyDown wParam=8 code0=[gd]
+11:25:32.432 RequestEdit op=0 ctxNil=False
+11:25:32.433 Edit op=0 text=[g]
+11:25:32.433   SetText2 hr=00000000
+11:25:32.435   RES hr=00000000 phr=00000000
+11:25:32.570 TestKey wParam=8 eat=1
+11:25:32.570 KeyDown wParam=8 code0=[g]
+11:25:32.571 RequestEdit op=2 ctxNil=False
+11:25:32.571 Edit op=2 text=[]
+11:25:32.572   RES hr=00000000 phr=00000000
+11:25:32.710 TestKey wParam=8 eat=0
+11:25:32.880 TestKey wParam=8 eat=0
+11:25:33.146 TestKey wParam=87 eat=1
+11:25:33.146 KeyDown wParam=87 code0=[]
+11:25:33.161 RequestEdit op=0 ctxNil=False
+11:25:33.162 Edit op=0 text=[w]
+11:25:33.162   GetSel hr=00000000 rangeNil=False
+11:25:33.162   StartComp hr=00000000 compNil=False
+11:25:33.162   SetText hr=00000000
+11:25:33.165   RES hr=00000000 phr=00000000
+11:25:33.235 TestKey wParam=70 eat=1
+11:25:33.235 KeyDown wParam=70 code0=[w]
+11:25:33.236 RequestEdit op=0 ctxNil=False
+11:25:33.236 Edit op=0 text=[wf]
+11:25:33.237   SetText2 hr=00000000
+11:25:33.239   RES hr=00000000 phr=00000000
+11:25:33.589 TestKey wParam=89 eat=1
+11:25:33.589 KeyDown wParam=89 code0=[wf]
+11:25:33.590 RequestEdit op=0 ctxNil=False
+11:25:33.590 Edit op=0 text=[wfy]
+11:25:33.590   SetText2 hr=00000000
+11:25:33.596   RES hr=00000000 phr=00000000
+11:25:33.719 TestKey wParam=89 eat=1
+11:25:33.720 KeyDown wParam=89 code0=[wfy]
+11:25:33.720 RequestEdit op=0 ctxNil=False
+11:25:33.720 Edit op=0 text=[wfyy]
+11:25:33.721   SetText2 hr=00000000
+11:25:33.733   RES hr=00000000 phr=00000000
+11:25:34.147 TestKey wParam=32 eat=1
+11:25:34.148 KeyDown wParam=32 code0=[wfyy]
+11:25:34.148 RequestEdit op=1 ctxNil=False
+11:25:34.148 Edit op=1 text=[会议]
+11:25:34.150   RES hr=00000000 phr=00000000
+11:25:35.290 TestKey wParam=77 eat=1
+11:25:35.290 KeyDown wParam=77 code0=[]
+11:25:35.300 RequestEdit op=0 ctxNil=False
+11:25:35.300 Edit op=0 text=[m]
+11:25:35.300   GetSel hr=00000000 rangeNil=False
+11:25:35.300   StartComp hr=00000000 compNil=False
+11:25:35.301   SetText hr=00000000
+11:25:35.303   RES hr=00000000 phr=00000000
+11:25:36.049 TestKey wParam=72 eat=1
+11:25:36.049 KeyDown wParam=72 code0=[m]
+11:25:36.050 RequestEdit op=0 ctxNil=False
+11:25:36.051 Edit op=0 text=[mh]
+11:25:36.051   SetText2 hr=00000000
+11:25:36.053   RES hr=00000000 phr=00000000
+11:25:36.254 TestKey wParam=32 eat=1
+11:25:36.254 KeyDown wParam=32 code0=[mh]
+11:25:36.254 RequestEdit op=1 ctxNil=False
+11:25:36.255 Edit op=1 text=[由]
+11:25:36.256   RES hr=00000000 phr=00000000
+11:25:36.714 TestKey wParam=75 eat=1
+11:25:36.715 KeyDown wParam=75 code0=[]
+11:25:36.724 RequestEdit op=0 ctxNil=False
+11:25:36.724 Edit op=0 text=[k]
+11:25:36.725   GetSel hr=00000000 rangeNil=False
+11:25:36.725   StartComp hr=00000000 compNil=False
+11:25:36.725   SetText hr=00000000
+11:25:36.727   RES hr=00000000 phr=00000000
+11:25:36.842 TestKey wParam=81 eat=1
+11:25:36.843 KeyDown wParam=81 code0=[k]
+11:25:36.844 RequestEdit op=0 ctxNil=False
+11:25:36.844 Edit op=0 text=[kq]
+11:25:36.844   SetText2 hr=00000000
+11:25:36.848   RES hr=00000000 phr=00000000
+11:25:36.975 TestKey wParam=73 eat=1
+11:25:36.975 KeyDown wParam=73 code0=[kq]
+11:25:36.976 RequestEdit op=0 ctxNil=False
+11:25:36.976 Edit op=0 text=[kqi]
+11:25:36.976   SetText2 hr=00000000
+11:25:36.978   RES hr=00000000 phr=00000000
+11:25:37.396 TestKey wParam=32 eat=1
+11:25:37.399 KeyDown wParam=32 code0=[kqi]
+11:25:37.399 RequestEdit op=1 ctxNil=False
+11:25:37.400 Edit op=1 text=[史]
+11:25:37.403   RES hr=00000000 phr=00000000
+11:25:38.232 TestKey wParam=73 eat=1
+11:25:38.232 KeyDown wParam=73 code0=[]
+11:25:38.249 RequestEdit op=0 ctxNil=False
+11:25:38.250 Edit op=0 text=[i]
+11:25:38.250   GetSel hr=00000000 rangeNil=False
+11:25:38.250   StartComp hr=00000000 compNil=False
+11:25:38.250   SetText hr=00000000
+11:25:38.252   RES hr=00000000 phr=00000000
+11:25:38.444 TestKey wParam=85 eat=1
+11:25:38.445 KeyDown wParam=85 code0=[i]
+11:25:38.446 RequestEdit op=0 ctxNil=False
+11:25:38.446 Edit op=0 text=[iu]
+11:25:38.446   SetText2 hr=00000000
+11:25:38.474   RES hr=00000000 phr=00000000
+11:25:38.619 TestKey wParam=71 eat=1
+11:25:38.619 KeyDown wParam=71 code0=[iu]
+11:25:38.620 RequestEdit op=0 ctxNil=False
+11:25:38.620 Edit op=0 text=[iug]
+11:25:38.621   SetText2 hr=00000000
+11:25:38.654   RES hr=00000000 phr=00000000
+11:25:40.758 TestKey wParam=51 eat=1
+11:25:40.759 KeyDown wParam=51 code0=[iug]
+11:25:40.759 RequestEdit op=1 ctxNil=False
+11:25:40.761 Edit op=1 text=[润]
+11:25:40.763   RES hr=00000000 phr=00000000
+11:25:41.148 TestKey wParam=68 eat=1
+11:25:41.149 KeyDown wParam=68 code0=[]
+11:25:41.160 RequestEdit op=0 ctxNil=False
+11:25:41.160 Edit op=0 text=[d]
+11:25:41.160   GetSel hr=00000000 rangeNil=False
+11:25:41.161   StartComp hr=00000000 compNil=False
+11:25:41.161   SetText hr=00000000
+11:25:41.163   RES hr=00000000 phr=00000000
+11:25:41.315 TestKey wParam=68 eat=1
+11:25:41.316 KeyDown wParam=68 code0=[d]
+11:25:41.316 RequestEdit op=0 ctxNil=False
+11:25:41.317 Edit op=0 text=[dd]
+11:25:41.317   SetText2 hr=00000000
+11:25:41.319   RES hr=00000000 phr=00000000
+11:25:41.482 TestKey wParam=68 eat=1
+11:25:41.482 KeyDown wParam=68 code0=[dd]
+11:25:41.483 RequestEdit op=0 ctxNil=False
+11:25:41.483 Edit op=0 text=[ddd]
+11:25:41.483   SetText2 hr=00000000
+11:25:41.519   RES hr=00000000 phr=00000000
+11:25:42.091 TestKey wParam=32 eat=1
+11:25:42.092 KeyDown wParam=32 code0=[ddd]
+11:25:42.092 RequestEdit op=1 ctxNil=False
+11:25:42.092 Edit op=1 text=[磊]
+11:25:42.093   RES hr=00000000 phr=00000000
+11:25:43.080 TestKey wParam=68 eat=1
+11:25:43.082 KeyDown wParam=68 code0=[]
+11:25:43.107 RequestEdit op=0 ctxNil=False
+11:25:43.107 Edit op=0 text=[d]
+11:25:43.108   GetSel hr=00000000 rangeNil=False
+11:25:43.109   StartComp hr=00000000 compNil=False
+11:25:43.109   SetText hr=00000000
+11:25:43.115   RES hr=00000000 phr=00000000
+11:25:43.219 TestKey wParam=68 eat=1
+11:25:43.220 KeyDown wParam=68 code0=[d]
+11:25:43.221 RequestEdit op=0 ctxNil=False
+11:25:43.221 Edit op=0 text=[dd]
+11:25:43.221   SetText2 hr=00000000
+11:25:43.223   RES hr=00000000 phr=00000000
+11:25:43.352 TestKey wParam=32 eat=1
+11:25:43.353 KeyDown wParam=32 code0=[dd]
+11:25:43.354 RequestEdit op=1 ctxNil=False
+11:25:43.354 Edit op=1 text=[大]
+11:25:43.358   RES hr=00000000 phr=00000000
+11:25:43.526 TestKey wParam=66 eat=1
+11:25:43.527 KeyDown wParam=66 code0=[]
+11:25:43.541 RequestEdit op=0 ctxNil=False
+11:25:43.542 Edit op=0 text=[b]
+11:25:43.543   GetSel hr=00000000 rangeNil=False
+11:25:43.543   StartComp hr=00000000 compNil=False
+11:25:43.544   SetText hr=00000000
+11:25:43.555   RES hr=00000000 phr=00000000
+11:25:43.620 TestKey wParam=87 eat=1
+11:25:43.620 KeyDown wParam=87 code0=[b]
+11:25:43.621 RequestEdit op=0 ctxNil=False
+11:25:43.621 Edit op=0 text=[bw]
+11:25:43.621   SetText2 hr=00000000
+11:25:43.635   RES hr=00000000 phr=00000000
+11:25:43.741 TestKey wParam=32 eat=1
+11:25:43.742 KeyDown wParam=32 code0=[bw]
+11:25:43.742 RequestEdit op=1 ctxNil=False
+11:25:43.742 Edit op=1 text=[队]
+11:25:43.744   RES hr=00000000 phr=00000000
+11:25:43.900 TestKey wParam=84 eat=1
+11:25:43.901 KeyDown wParam=84 code0=[]
+11:25:43.917 RequestEdit op=0 ctxNil=False
+11:25:43.918 Edit op=0 text=[t]
+11:25:43.918   GetSel hr=00000000 rangeNil=False
+11:25:43.918   StartComp hr=00000000 compNil=False
+11:25:43.918   SetText hr=00000000
+11:25:43.921   RES hr=00000000 phr=00000000
+11:25:44.039 TestKey wParam=65 eat=1
+11:25:44.040 KeyDown wParam=65 code0=[t]
+11:25:44.042 RequestEdit op=0 ctxNil=False
+11:25:44.042 Edit op=0 text=[ta]
+11:25:44.043   SetText2 hr=00000000
+11:25:44.047   RES hr=00000000 phr=00000000
+11:25:44.191 TestKey wParam=32 eat=1
+11:25:44.191 KeyDown wParam=32 code0=[ta]
+11:25:44.192 RequestEdit op=1 ctxNil=False
+11:25:44.192 Edit op=1 text=[长]
+11:25:44.193   RES hr=00000000 phr=00000000
+11:25:45.363 TestKey wParam=8 eat=0
+11:25:45.555 TestKey wParam=8 eat=0
+11:25:45.803 TestKey wParam=8 eat=0
+11:25:46.271 TestKey wParam=67 eat=1
+11:25:46.271 KeyDown wParam=67 code0=[]
+11:25:46.276 RequestEdit op=0 ctxNil=False
+11:25:46.276 Edit op=0 text=[c]
+11:25:46.276   GetSel hr=00000000 rangeNil=False
+11:25:46.276   StartComp hr=00000000 compNil=False
+11:25:46.277   SetText hr=00000000
+11:25:46.279   RES hr=00000000 phr=00000000
+11:25:46.341 TestKey wParam=68 eat=1
+11:25:46.342 KeyDown wParam=68 code0=[c]
+11:25:46.343 RequestEdit op=0 ctxNil=False
+11:25:46.344 Edit op=0 text=[cd]
+11:25:46.344   SetText2 hr=00000000
+11:25:46.373   RES hr=00000000 phr=00000000
+11:25:46.456 TestKey wParam=76 eat=1
+11:25:46.458 KeyDown wParam=76 code0=[cd]
+11:25:46.459 RequestEdit op=0 ctxNil=False
+11:25:46.460 Edit op=0 text=[cdl]
+11:25:46.461   SetText2 hr=00000000
+11:25:46.552   RES hr=00000000 phr=00000000
+11:25:46.582 TestKey wParam=75 eat=1
+11:25:46.583 KeyDown wParam=75 code0=[cdl]
+11:25:46.583 RequestEdit op=0 ctxNil=False
+11:25:46.584 Edit op=0 text=[cdlk]
+11:25:46.584   SetText2 hr=00000000
+11:25:46.586   RES hr=00000000 phr=00000000
+11:25:47.235 TestKey wParam=32 eat=1
+11:25:47.236 KeyDown wParam=32 code0=[cdlk]
+11:25:47.236 RequestEdit op=1 ctxNil=False
+11:25:47.237 Edit op=1 text=[参加]
+11:25:47.240   RES hr=00000000 phr=00000000
+11:25:47.508 TestKey wParam=190 eat=0
+11:25:47.955 TestKey wParam=13 eat=0
+11:26:06.399 TestKey wParam=77 eat=1
+11:26:06.401 KeyDown wParam=77 code0=[]
+11:26:06.430 RequestEdit op=0 ctxNil=False
+11:26:06.430 Edit op=0 text=[m]
+11:26:06.431   GetSel hr=00000000 rangeNil=False
+11:26:06.431   StartComp hr=00000000 compNil=False
+11:26:06.431   SetText hr=00000000
+11:26:06.436   RES hr=00000000 phr=00000000
+11:26:06.636 TestKey wParam=72 eat=1
+11:26:06.637 KeyDown wParam=72 code0=[m]
+11:26:06.641 RequestEdit op=0 ctxNil=False
+11:26:06.642 Edit op=0 text=[mh]
+11:26:06.643   SetText2 hr=00000000
+11:26:06.649   RES hr=00000000 phr=00000000
+11:26:06.795 TestKey wParam=32 eat=1
+11:26:06.795 KeyDown wParam=32 code0=[mh]
+11:26:06.796 RequestEdit op=1 ctxNil=False
+11:26:06.796 Edit op=1 text=[由]
+11:26:06.797   RES hr=00000000 phr=00000000
+11:26:07.928 TestKey wParam=87 eat=1
+11:26:07.929 KeyDown wParam=87 code0=[]
+11:26:07.953 RequestEdit op=0 ctxNil=False
+11:26:07.953 Edit op=0 text=[w]
+11:26:07.954   GetSel hr=00000000 rangeNil=False
+11:26:07.954   StartComp hr=00000000 compNil=False
+11:26:07.954   SetText hr=00000000
+11:26:07.958   RES hr=00000000 phr=00000000
+11:26:08.014 TestKey wParam=81 eat=1
+11:26:08.015 KeyDown wParam=81 code0=[w]
+11:26:08.016 RequestEdit op=0 ctxNil=False
+11:26:08.016 Edit op=0 text=[wq]
+11:26:08.016   SetText2 hr=00000000
+11:26:08.020   RES hr=00000000 phr=00000000
+11:26:08.172 TestKey wParam=73 eat=1
+11:26:08.174 KeyDown wParam=73 code0=[wq]
+11:26:08.174 RequestEdit op=0 ctxNil=False
+11:26:08.175 Edit op=0 text=[wqi]
+11:26:08.175   SetText2 hr=00000000
+11:26:08.179   RES hr=00000000 phr=00000000
+11:26:08.285 TestKey wParam=32 eat=1
+11:26:08.285 KeyDown wParam=32 code0=[wqi]
+11:26:08.286 RequestEdit op=1 ctxNil=False
+11:26:08.286 Edit op=1 text=[你]
+11:26:08.289   RES hr=00000000 phr=00000000
+11:26:09.310 TestKey wParam=87 eat=1
+11:26:09.311 KeyDown wParam=87 code0=[]
+11:26:09.334 RequestEdit op=0 ctxNil=False
+11:26:09.334 Edit op=0 text=[w]
+11:26:09.335   GetSel hr=00000000 rangeNil=False
+11:26:09.335   StartComp hr=00000000 compNil=False
+11:26:09.336   SetText hr=00000000
+11:26:09.338   RES hr=00000000 phr=00000000
+11:26:09.437 TestKey wParam=65 eat=1
+11:26:09.438 KeyDown wParam=65 code0=[w]
+11:26:09.440 RequestEdit op=0 ctxNil=False
+11:26:09.441 Edit op=0 text=[wa]
+11:26:09.441   SetText2 hr=00000000
+11:26:09.445   RES hr=00000000 phr=00000000
+11:26:10.060 TestKey wParam=32 eat=1
+11:26:10.060 KeyDown wParam=32 code0=[wa]
+11:26:10.061 RequestEdit op=1 ctxNil=False
+11:26:10.061 Edit op=1 text=[代]
+11:26:10.062   RES hr=00000000 phr=00000000
+11:26:11.106 TestKey wParam=8 eat=0
+11:26:12.130 TestKey wParam=67 eat=1
+11:26:12.131 KeyDown wParam=67 code0=[]
+11:26:12.135 RequestEdit op=0 ctxNil=False
+11:26:12.135 Edit op=0 text=[c]
+11:26:12.136   GetSel hr=00000000 rangeNil=False
+11:26:12.136   StartComp hr=00000000 compNil=False
+11:26:12.136   SetText hr=00000000
+11:26:12.139   RES hr=00000000 phr=00000000
+11:26:12.219 TestKey wParam=68 eat=1
+11:26:12.220 KeyDown wParam=68 code0=[c]
+11:26:12.221 RequestEdit op=0 ctxNil=False
+11:26:12.222 Edit op=0 text=[cd]
+11:26:12.223   SetText2 hr=00000000
+11:26:12.227   RES hr=00000000 phr=00000000
+11:26:12.743 TestKey wParam=87 eat=1
+11:26:12.744 KeyDown wParam=87 code0=[cd]
+11:26:12.745 RequestEdit op=0 ctxNil=False
+11:26:12.745 Edit op=0 text=[cdw]
+11:26:12.746   SetText2 hr=00000000
+11:26:12.802   RES hr=00000000 phr=00000000
+11:26:12.839 TestKey wParam=70 eat=1
+11:26:12.839 KeyDown wParam=70 code0=[cdw]
+11:26:12.839 RequestEdit op=0 ctxNil=False
+11:26:12.839 Edit op=0 text=[cdwf]
+11:26:12.840   SetText2 hr=00000000
+11:26:12.841   RES hr=00000000 phr=00000000
+11:26:13.492 TestKey wParam=32 eat=1
+11:26:13.493 KeyDown wParam=32 code0=[cdwf]
+11:26:13.493 RequestEdit op=1 ctxNil=False
+11:26:13.494 Edit op=1 text=[参会]
+11:26:13.496   RES hr=00000000 phr=00000000
+11:26:13.835 TestKey wParam=190 eat=0
+11:26:22.147 TestKey wParam=87 eat=1
+11:26:22.149 KeyDown wParam=87 code0=[]
+11:26:22.176 RequestEdit op=0 ctxNil=False
+11:26:22.177 Edit op=0 text=[w]
+11:26:22.177   GetSel hr=00000000 rangeNil=False
+11:26:22.177   StartComp hr=00000000 compNil=False
+11:26:22.177   SetText hr=00000000
+11:26:22.181   RES hr=00000000 phr=00000000
+11:26:22.228 TestKey wParam=70 eat=1
+11:26:22.228 KeyDown wParam=70 code0=[w]
+11:26:22.230 RequestEdit op=0 ctxNil=False
+11:26:22.230 Edit op=0 text=[wf]
+11:26:22.231   SetText2 hr=00000000
+11:26:22.233   RES hr=00000000 phr=00000000
+11:26:22.402 TestKey wParam=89 eat=1
+11:26:22.403 KeyDown wParam=89 code0=[wf]
+11:26:22.405 RequestEdit op=0 ctxNil=False
+11:26:22.406 Edit op=0 text=[wfy]
+11:26:22.407   SetText2 hr=00000000
+11:26:22.412   RES hr=00000000 phr=00000000
+11:26:22.551 TestKey wParam=89 eat=1
+11:26:22.551 KeyDown wParam=89 code0=[wfy]
+11:26:22.551 RequestEdit op=0 ctxNil=False
+11:26:22.552 Edit op=0 text=[wfyy]
+11:26:22.552   SetText2 hr=00000000
+11:26:22.556   RES hr=00000000 phr=00000000
+11:26:22.934 TestKey wParam=32 eat=1
+11:26:22.935 KeyDown wParam=32 code0=[wfyy]
+11:26:22.936 RequestEdit op=1 ctxNil=False
+11:26:22.936 Edit op=1 text=[会议]
+11:26:22.939   RES hr=00000000 phr=00000000
+11:26:23.448 TestKey wParam=73 eat=1
+11:26:23.449 KeyDown wParam=73 code0=[]
+11:26:23.470 RequestEdit op=0 ctxNil=False
+11:26:23.470 Edit op=0 text=[i]
+11:26:23.471   GetSel hr=00000000 rangeNil=False
+11:26:23.471   StartComp hr=00000000 compNil=False
+11:26:23.471   SetText hr=00000000
+11:26:23.476   RES hr=00000000 phr=00000000
+11:26:23.635 TestKey wParam=77 eat=1
+11:26:23.638 KeyDown wParam=77 code0=[i]
+11:26:23.641 RequestEdit op=0 ctxNil=False
+11:26:23.642 Edit op=0 text=[im]
+11:26:23.643   SetText2 hr=00000000
+11:26:23.647   RES hr=00000000 phr=00000000
+11:26:23.749 TestKey wParam=32 eat=1
+11:26:23.751 KeyDown wParam=32 code0=[im]
+11:26:23.751 RequestEdit op=1 ctxNil=False
+11:26:23.752 Edit op=1 text=[没]
+11:26:23.754   RES hr=00000000 phr=00000000
+11:26:24.001 TestKey wParam=69 eat=1
+11:26:24.002 KeyDown wParam=69 code0=[]
+11:26:24.010 RequestEdit op=0 ctxNil=False
+11:26:24.010 Edit op=0 text=[e]
+11:26:24.011   GetSel hr=00000000 rangeNil=False
+11:26:24.011   StartComp hr=00000000 compNil=False
+11:26:24.011   SetText hr=00000000
+11:26:24.015   RES hr=00000000 phr=00000000
+11:26:24.181 TestKey wParam=32 eat=1
+11:26:24.182 KeyDown wParam=32 code0=[e]
+11:26:24.183 RequestEdit op=1 ctxNil=False
+11:26:24.183 Edit op=1 text=[有]
+11:26:24.186   RES hr=00000000 phr=00000000
+11:26:24.982 TestKey wParam=77 eat=1
+11:26:24.983 KeyDown wParam=77 code0=[]
+11:26:25.000 RequestEdit op=0 ctxNil=False
+11:26:25.001 Edit op=0 text=[m]
+11:26:25.001   GetSel hr=00000000 rangeNil=False
+11:26:25.001   StartComp hr=00000000 compNil=False
+11:26:25.002   SetText hr=00000000
+11:26:25.005   RES hr=00000000 phr=00000000
+11:26:25.119 TestKey wParam=81 eat=1
+11:26:25.120 KeyDown wParam=81 code0=[m]
+11:26:25.121 RequestEdit op=0 ctxNil=False
+11:26:25.121 Edit op=0 text=[mq]
+11:26:25.121   SetText2 hr=00000000
+11:26:25.123   RES hr=00000000 phr=00000000
+11:26:25.240 TestKey wParam=81 eat=1
+11:26:25.240 KeyDown wParam=81 code0=[mq]
+11:26:25.240 RequestEdit op=0 ctxNil=False
+11:26:25.241 Edit op=0 text=[mqq]
+11:26:25.241   SetText2 hr=00000000
+11:26:25.242   RES hr=00000000 phr=00000000
+11:26:25.353 TestKey wParam=32 eat=1
+11:26:25.353 KeyDown wParam=32 code0=[mqq]
+11:26:25.354 RequestEdit op=1 ctxNil=False
+11:26:25.354 Edit op=1 text=[网]
+11:26:25.355   RES hr=00000000 phr=00000000
+11:26:25.495 TestKey wParam=80 eat=1
+11:26:25.496 KeyDown wParam=80 code0=[]
+11:26:25.504 RequestEdit op=0 ctxNil=False
+11:26:25.504 Edit op=0 text=[p]
+11:26:25.504   GetSel hr=00000000 rangeNil=False
+11:26:25.504   StartComp hr=00000000 compNil=False
+11:26:25.505   SetText hr=00000000
+11:26:25.507   RES hr=00000000 phr=00000000
+11:26:25.606 TestKey wParam=86 eat=1
+11:26:25.607 KeyDown wParam=86 code0=[p]
+11:26:25.607 RequestEdit op=0 ctxNil=False
+11:26:25.608 Edit op=0 text=[pv]
+11:26:25.608   SetText2 hr=00000000
+11:26:25.616   RES hr=00000000 phr=00000000
+11:26:25.731 TestKey wParam=32 eat=1
+11:26:25.731 KeyDown wParam=32 code0=[pv]
+11:26:25.731 RequestEdit op=1 ctxNil=False
+11:26:25.732 Edit op=1 text=[安]
+11:26:25.733   RES hr=00000000 phr=00000000
+11:26:26.065 TestKey wParam=86 eat=1
+11:26:26.065 KeyDown wParam=86 code0=[]
+11:26:26.071 RequestEdit op=0 ctxNil=False
+11:26:26.072 Edit op=0 text=[v]
+11:26:26.072   GetSel hr=00000000 rangeNil=False
+11:26:26.073   StartComp hr=00000000 compNil=False
+11:26:26.073   SetText hr=00000000
+11:26:26.075   RES hr=00000000 phr=00000000
+11:26:26.196 TestKey wParam=32 eat=1
+11:26:26.196 KeyDown wParam=32 code0=[v]
+11:26:26.196 RequestEdit op=1 ctxNil=False
+11:26:26.197 Edit op=1 text=[发]
+11:26:26.198   RES hr=00000000 phr=00000000
+11:26:26.434 TestKey wParam=89 eat=1
+11:26:26.434 KeyDown wParam=89 code0=[]
+11:26:26.445 RequestEdit op=0 ctxNil=False
+11:26:26.445 Edit op=0 text=[y]
+11:26:26.445   GetSel hr=00000000 rangeNil=False
+11:26:26.445   StartComp hr=00000000 compNil=False
+11:26:26.446   SetText hr=00000000
+11:26:26.449   RES hr=00000000 phr=00000000
+11:26:26.583 TestKey wParam=89 eat=1
+11:26:26.584 KeyDown wParam=89 code0=[y]
+11:26:26.585 RequestEdit op=0 ctxNil=False
+11:26:26.586 Edit op=0 text=[yy]
+11:26:26.586   SetText2 hr=00000000
+11:26:26.589   RES hr=00000000 phr=00000000
+11:26:26.731 TestKey wParam=89 eat=1
+11:26:26.732 KeyDown wParam=89 code0=[yy]
+11:26:26.733 RequestEdit op=0 ctxNil=False
+11:26:26.733 Edit op=0 text=[yyy]
+11:26:26.734   SetText2 hr=00000000
+11:26:26.737   RES hr=00000000 phr=00000000
+11:26:27.250 TestKey wParam=32 eat=1
+11:26:27.251 KeyDown wParam=32 code0=[yyy]
+11:26:27.251 RequestEdit op=1 ctxNil=False
+11:26:27.251 Edit op=1 text=[言]
+11:26:27.253   RES hr=00000000 phr=00000000
+11:26:28.016 TestKey wParam=190 eat=0
+11:26:34.237 TestKey wParam=13 eat=0
+11:26:46.581 KeyDown wParam=82 code0=[]
+11:26:46.605 RequestEdit op=0 ctxNil=False
+11:26:46.605 Edit op=0 text=[r]
+11:26:46.605   GetSel hr=00000000 rangeNil=False
+11:26:46.606   StartComp hr=00000000 compNil=False
+11:26:46.606   SetText hr=00000000
+11:26:46.610   RES hr=00000000 phr=00000000
+11:26:46.699 KeyDown wParam=80 code0=[r]
+11:26:46.702 RequestEdit op=0 ctxNil=False
+11:26:46.703 Edit op=0 text=[rp]
+11:26:46.704   SetText2 hr=00000000
+11:26:46.711   RES hr=00000000 phr=00000000
+11:26:46.798 KeyDown wParam=86 code0=[rp]
+11:26:46.799 RequestEdit op=0 ctxNil=False
+11:26:46.800 Edit op=0 text=[rpv]
+11:26:46.801   SetText2 hr=00000000
+11:26:46.809   RES hr=00000000 phr=00000000
+11:26:46.922 KeyDown wParam=32 code0=[rpv]
+11:26:46.923 RequestEdit op=1 ctxNil=False
+11:26:46.923 Edit op=1 text=[按]
+11:26:46.925   RES hr=00000000 phr=00000000
+11:26:48.046 KeyDown wParam=68 code0=[]
+11:26:48.056 RequestEdit op=0 ctxNil=False
+11:26:48.056 Edit op=0 text=[d]
+11:26:48.056   GetSel hr=00000000 rangeNil=False
+11:26:48.056   StartComp hr=00000000 compNil=False
+11:26:48.057   SetText hr=00000000
+11:26:48.060   RES hr=00000000 phr=00000000
+11:26:48.274 KeyDown wParam=65 code0=[d]
+11:26:48.275 RequestEdit op=0 ctxNil=False
+11:26:48.276 Edit op=0 text=[da]
+11:26:48.276   SetText2 hr=00000000
+11:26:48.309   RES hr=00000000 phr=00000000
+11:26:48.643 KeyDown wParam=32 code0=[da]
+11:26:48.644 RequestEdit op=1 ctxNil=False
+11:26:48.645 Edit op=1 text=[左]
+11:26:48.650   RES hr=00000000 phr=00000000
+11:26:48.850 KeyDown wParam=68 code0=[]
+11:26:48.876 RequestEdit op=0 ctxNil=False
+11:26:48.876 Edit op=0 text=[d]
+11:26:48.876   GetSel hr=00000000 rangeNil=False
+11:26:48.876   StartComp hr=00000000 compNil=False
+11:26:48.877   SetText hr=00000000
+11:26:48.880   RES hr=00000000 phr=00000000
+11:26:48.992 KeyDown wParam=75 code0=[d]
+11:26:48.993 RequestEdit op=0 ctxNil=False
+11:26:48.993 Edit op=0 text=[dk]
+11:26:48.993   SetText2 hr=00000000
+11:26:48.996   RES hr=00000000 phr=00000000
+11:26:49.090 KeyDown wParam=32 code0=[dk]
+11:26:49.090 RequestEdit op=1 ctxNil=False
+11:26:49.090 Edit op=1 text=[右]
+11:26:49.092   RES hr=00000000 phr=00000000
+11:42:51.517 Activate tid=24
+11:42:51.962 AdviseKeyEventSink advised=True
+11:42:51.962 Set OPENCLOSE=1 hr=00000000
+11:42:53.200 KeyDown wParam=16 code0=[]
+11:42:54.284 KeyDown wParam=65 code0=[]
+11:42:54.300 RequestEdit op=0 ctxNil=False
+11:42:54.300 Edit op=0 text=[a]
+11:42:54.300   GetSel hr=00000000 rangeNil=False
+11:42:54.300   StartComp hr=00000000 compNil=False
+11:42:54.301   SetText hr=00000000
+11:42:54.304   RES hr=00000000 phr=00000000
+11:42:56.860 KeyDown wParam=32 code0=[a]
+11:42:56.862 RequestEdit op=1 ctxNil=False
+11:42:56.863 Edit op=1 text=[工]
+11:42:56.867   RES hr=00000000 phr=00000000
+11:42:58.295 KeyDown wParam=70 code0=[]
+11:42:58.336 RequestEdit op=0 ctxNil=False
+11:42:58.336 Edit op=0 text=[f]
+11:42:58.337   GetSel hr=00000000 rangeNil=False
+11:42:58.337   StartComp hr=00000000 compNil=False
+11:42:58.337   SetText hr=00000000
+11:42:58.341   RES hr=00000000 phr=00000000
+11:42:58.431 KeyDown wParam=32 code0=[f]
+11:42:58.431 RequestEdit op=1 ctxNil=False
+11:42:58.432 Edit op=1 text=[地]
+11:42:58.434   RES hr=00000000 phr=00000000
+11:42:59.103 KeyDown wParam=16 code0=[]
+11:43:00.017 KeyDown wParam=68 code0=[]
+11:43:00.033 RequestEdit op=0 ctxNil=False
+11:43:00.033 Edit op=0 text=[d]
+11:43:00.033   GetSel hr=00000000 rangeNil=False
+11:43:00.034   StartComp hr=00000000 compNil=False
+11:43:00.035   SetText hr=00000000
+11:43:00.038   RES hr=00000000 phr=00000000
+11:43:00.149 KeyDown wParam=70 code0=[d]
+11:43:00.151 RequestEdit op=0 ctxNil=False
+11:43:00.151 Edit op=0 text=[df]
+11:43:00.152   SetText2 hr=00000000
+11:43:00.170   RES hr=00000000 phr=00000000
+11:43:00.300 KeyDown wParam=68 code0=[df]
+11:43:00.301 RequestEdit op=0 ctxNil=False
+11:43:00.302 Edit op=0 text=[dfd]
+11:43:00.302   SetText2 hr=00000000
+11:43:00.308   RES hr=00000000 phr=00000000
+11:43:00.931 KeyDown wParam=8 code0=[dfd]
+11:43:00.932 RequestEdit op=0 ctxNil=False
+11:43:00.933 Edit op=0 text=[df]
+11:43:00.933   SetText2 hr=00000000
+11:43:00.935   RES hr=00000000 phr=00000000
+11:43:01.071 KeyDown wParam=8 code0=[df]
+11:43:01.083 RequestEdit op=0 ctxNil=False
+11:43:01.083 Edit op=0 text=[d]
+11:43:01.083   SetText2 hr=00000000
+11:43:01.085   RES hr=00000000 phr=00000000
+11:43:01.229 KeyDown wParam=8 code0=[d]
+11:43:01.230 RequestEdit op=2 ctxNil=False
+11:43:01.230 Edit op=2 text=[]
+11:43:01.231   RES hr=00000000 phr=00000000
+11:43:04.661 KeyDown wParam=8 code0=[]
+11:43:04.800 KeyDown wParam=8 code0=[]
+11:43:04.950 KeyDown wParam=8 code0=[]
+11:43:10.643 Activate tid=88
+11:43:11.104 AdviseKeyEventSink advised=True
+11:43:11.108 Set OPENCLOSE=1 hr=00000000
+11:43:31.816 KeyDown wParam=75 code0=[]
+11:43:31.827 RequestEdit op=0 ctxNil=False
+11:43:31.827 Edit op=0 text=[k]
+11:43:31.827   GetSel hr=00000000 rangeNil=False
+11:43:31.828   StartComp hr=00000000 compNil=False
+11:43:31.828   SetText hr=00000000
+11:43:31.830   RES hr=00000000 phr=00000000
+11:43:31.924 KeyDown wParam=32 code0=[k]
+11:43:31.924 RequestEdit op=1 ctxNil=False
+11:43:31.924 Edit op=1 text=[中]
+11:43:31.926   RES hr=00000000 phr=00000000
+11:43:32.616 KeyDown wParam=65 code0=[]
+11:43:32.687 RequestEdit op=0 ctxNil=False
+11:43:32.688 Edit op=0 text=[a]
+11:43:32.689   GetSel hr=00000000 rangeNil=False
+11:43:32.690   StartComp hr=00000000 compNil=False
+11:43:32.691   SetText hr=00000000
+11:43:32.707   RES hr=00000000 phr=00000000
+11:43:32.709 KeyDown wParam=77 code0=[a]
+11:43:32.714 RequestEdit op=0 ctxNil=False
+11:43:32.715 Edit op=0 text=[am]
+11:43:32.716   SetText2 hr=00000000
+11:43:32.726   RES hr=00000000 phr=00000000
+11:43:32.814 KeyDown wParam=68 code0=[am]
+11:43:32.816 RequestEdit op=0 ctxNil=False
+11:43:32.817 Edit op=0 text=[amd]
+11:43:32.819   SetText2 hr=00000000
+11:43:32.828   RES hr=00000000 phr=00000000
+11:43:32.956 KeyDown wParam=89 code0=[amd]
+11:43:32.957 RequestEdit op=0 ctxNil=False
+11:43:32.958 Edit op=0 text=[amdy]
+11:43:32.959   SetText2 hr=00000000
+11:43:32.964   RES hr=00000000 phr=00000000
+11:43:33.786 KeyDown wParam=8 code0=[amdy]
+11:43:33.786 RequestEdit op=0 ctxNil=False
+11:43:33.787 Edit op=0 text=[amd]
+11:43:33.787   SetText2 hr=00000000
+11:43:33.790   RES hr=00000000 phr=00000000
+11:43:33.944 KeyDown wParam=8 code0=[amd]
+11:43:33.946 RequestEdit op=0 ctxNil=False
+11:43:33.946 Edit op=0 text=[am]
+11:43:33.946   SetText2 hr=00000000
+11:43:33.949   RES hr=00000000 phr=00000000
+11:43:36.423 KeyDown wParam=52 code0=[am]
+11:43:36.423 RequestEdit op=1 ctxNil=False
+11:43:36.423 Edit op=1 text=[英文]
+11:43:36.425   RES hr=00000000 phr=00000000
+11:43:37.620 KeyDown wParam=65 code0=[]
+11:43:37.638 RequestEdit op=0 ctxNil=False
+11:43:37.639 Edit op=0 text=[a]
+11:43:37.639   GetSel hr=00000000 rangeNil=False
+11:43:37.639   StartComp hr=00000000 compNil=False
+11:43:37.640   SetText hr=00000000
+11:43:37.644   RES hr=00000000 phr=00000000
+11:43:37.744 KeyDown wParam=86 code0=[a]
+11:43:37.745 RequestEdit op=0 ctxNil=False
+11:43:37.745 Edit op=0 text=[av]
+11:43:37.745   SetText2 hr=00000000
+11:43:37.747   RES hr=00000000 phr=00000000
+11:43:37.990 KeyDown wParam=82 code0=[av]
+11:43:37.991 RequestEdit op=0 ctxNil=False
+11:43:37.991 Edit op=0 text=[avr]
+11:43:37.992   SetText2 hr=00000000
+11:43:37.995   RES hr=00000000 phr=00000000
+11:43:38.076 KeyDown wParam=81 code0=[avr]
+11:43:38.077 RequestEdit op=0 ctxNil=False
+11:43:38.077 Edit op=0 text=[avrq]
+11:43:38.078   SetText2 hr=00000000
+11:43:38.081   RES hr=00000000 phr=00000000
+11:43:38.676 KeyDown wParam=32 code0=[avrq]
+11:43:38.676 RequestEdit op=1 ctxNil=False
+11:43:38.677 Edit op=1 text=[切换]
+11:43:38.678   RES hr=00000000 phr=00000000
+11:43:40.178 KeyDown wParam=188 code0=[]
+11:43:40.451 KeyDown wParam=82 code0=[]
+11:43:40.471 RequestEdit op=0 ctxNil=False
+11:43:40.472 Edit op=0 text=[r]
+11:43:40.472   GetSel hr=00000000 rangeNil=False
+11:43:40.472   StartComp hr=00000000 compNil=False
+11:43:40.473   SetText hr=00000000
+11:43:40.477   RES hr=00000000 phr=00000000
+11:43:40.558 KeyDown wParam=80 code0=[r]
+11:43:40.559 RequestEdit op=0 ctxNil=False
+11:43:40.560 Edit op=0 text=[rp]
+11:43:40.560   SetText2 hr=00000000
+11:43:40.563   RES hr=00000000 phr=00000000
+11:43:40.668 KeyDown wParam=86 code0=[rp]
+11:43:40.668 RequestEdit op=0 ctxNil=False
+11:43:40.669 Edit op=0 text=[rpv]
+11:43:40.669   SetText2 hr=00000000
+11:43:40.672   RES hr=00000000 phr=00000000
+11:43:40.791 KeyDown wParam=32 code0=[rpv]
+11:43:40.792 RequestEdit op=1 ctxNil=False
+11:43:40.792 Edit op=1 text=[按]
+11:43:40.793   RES hr=00000000 phr=00000000
+11:43:43.378 KeyDown wParam=81 code0=[]
+11:43:43.410 RequestEdit op=0 ctxNil=False
+11:43:43.410 Edit op=0 text=[q]
+11:43:43.410   GetSel hr=00000000 rangeNil=False
+11:43:43.411   StartComp hr=00000000 compNil=False
+11:43:43.413   SetText hr=00000000
+11:43:43.418   RES hr=00000000 phr=00000000
+11:43:43.564 KeyDown wParam=86 code0=[q]
+11:43:43.565 RequestEdit op=0 ctxNil=False
+11:43:43.566 Edit op=0 text=[qv]
+11:43:43.566   SetText2 hr=00000000
+11:43:43.571   RES hr=00000000 phr=00000000
+11:43:43.738 KeyDown wParam=70 code0=[qv]
+11:43:43.738 RequestEdit op=0 ctxNil=False
+11:43:43.738 Edit op=0 text=[qvf]
+11:43:43.739   SetText2 hr=00000000
+11:43:43.742   RES hr=00000000 phr=00000000
+11:43:43.943 KeyDown wParam=80 code0=[qvf]
+11:43:43.944 RequestEdit op=0 ctxNil=False
+11:43:43.945 Edit op=0 text=[qvfp]
+11:43:43.945   SetText2 hr=00000000
+11:43:43.951   RES hr=00000000 phr=00000000
+11:43:44.629 KeyDown wParam=32 code0=[qvfp]
+11:43:44.629 RequestEdit op=1 ctxNil=False
+11:43:44.630 Edit op=1 text=[键]
+11:43:44.632   RES hr=00000000 phr=00000000
+11:43:45.683 KeyDown wParam=73 code0=[]
+11:43:45.706 RequestEdit op=0 ctxNil=False
+11:43:45.707 Edit op=0 text=[i]
+11:43:45.707   GetSel hr=00000000 rangeNil=False
+11:43:45.707   StartComp hr=00000000 compNil=False
+11:43:45.708   SetText hr=00000000
+11:43:45.713   RES hr=00000000 phr=00000000
+11:43:45.893 KeyDown wParam=77 code0=[i]
+11:43:45.894 RequestEdit op=0 ctxNil=False
+11:43:45.895 Edit op=0 text=[im]
+11:43:45.895   SetText2 hr=00000000
+11:43:45.903   RES hr=00000000 phr=00000000
+11:43:46.080 KeyDown wParam=32 code0=[im]
+11:43:46.081 RequestEdit op=1 ctxNil=False
+11:43:46.081 Edit op=1 text=[没]
+11:43:46.082   RES hr=00000000 phr=00000000
+11:43:46.790 KeyDown wParam=69 code0=[]
+11:43:46.796 RequestEdit op=0 ctxNil=False
+11:43:46.796 Edit op=0 text=[e]
+11:43:46.796   GetSel hr=00000000 rangeNil=False
+11:43:46.796   StartComp hr=00000000 compNil=False
+11:43:46.797   SetText hr=00000000
+11:43:46.800   RES hr=00000000 phr=00000000
+11:43:46.888 KeyDown wParam=32 code0=[e]
+11:43:46.888 RequestEdit op=1 ctxNil=False
+11:43:46.889 Edit op=1 text=[有]
+11:43:46.891   RES hr=00000000 phr=00000000
+11:43:51.179 KeyDown wParam=65 code0=[]
+11:43:51.203 RequestEdit op=0 ctxNil=False
+11:43:51.203 Edit op=0 text=[a]
+11:43:51.203   GetSel hr=00000000 rangeNil=False
+11:43:51.204   StartComp hr=00000000 compNil=False
+11:43:51.204   SetText hr=00000000
+11:43:51.209   RES hr=00000000 phr=00000000
+11:43:51.304 KeyDown wParam=86 code0=[a]
+11:43:51.304 RequestEdit op=0 ctxNil=False
+11:43:51.305 Edit op=0 text=[av]
+11:43:51.305   SetText2 hr=00000000
+11:43:51.307   RES hr=00000000 phr=00000000
+11:43:51.603 KeyDown wParam=82 code0=[av]
+11:43:51.604 RequestEdit op=0 ctxNil=False
+11:43:51.604 Edit op=0 text=[avr]
+11:43:51.604   SetText2 hr=00000000
+11:43:51.607   RES hr=00000000 phr=00000000
+11:43:51.690 KeyDown wParam=81 code0=[avr]
+11:43:51.691 RequestEdit op=0 ctxNil=False
+11:43:51.692 Edit op=0 text=[avrq]
+11:43:51.693   SetText2 hr=00000000
+11:43:51.696   RES hr=00000000 phr=00000000
+11:43:52.211 KeyDown wParam=32 code0=[avrq]
+11:43:52.211 RequestEdit op=1 ctxNil=False
+11:43:52.213 Edit op=1 text=[切换]
+11:43:52.216   RES hr=00000000 phr=00000000
+11:43:52.424 KeyDown wParam=68 code0=[]
+11:43:52.440 RequestEdit op=0 ctxNil=False
+11:43:52.440 Edit op=0 text=[d]
+11:43:52.440   GetSel hr=00000000 rangeNil=False
+11:43:52.440   StartComp hr=00000000 compNil=False
+11:43:52.441   SetText hr=00000000
+11:43:52.445   RES hr=00000000 phr=00000000
+11:43:52.548 KeyDown wParam=78 code0=[d]
+11:43:52.549 RequestEdit op=0 ctxNil=False
+11:43:52.549 Edit op=0 text=[dn]
+11:43:52.549   SetText2 hr=00000000
+11:43:52.551   RES hr=00000000 phr=00000000
+11:43:52.677 KeyDown wParam=65 code0=[dn]
+11:43:52.678 RequestEdit op=0 ctxNil=False
+11:43:52.680 Edit op=0 text=[dna]
+11:43:52.680   SetText2 hr=00000000
+11:43:52.737   RES hr=00000000 phr=00000000
+11:43:52.795 KeyDown wParam=76 code0=[dna]
+11:43:52.796 RequestEdit op=0 ctxNil=False
+11:43:52.796 Edit op=0 text=[dnal]
+11:43:52.797   SetText2 hr=00000000
+11:43:52.801   RES hr=00000000 phr=00000000
+11:43:53.286 KeyDown wParam=32 code0=[dnal]
+11:43:53.287 RequestEdit op=1 ctxNil=False
+11:43:53.288 Edit op=1 text=[成功]
+11:43:53.293   RES hr=00000000 phr=00000000
+11:43:53.888 KeyDown wParam=13 code0=[]
+11:44:11.549 Activate tid=88
+11:44:12.037 AdviseKeyEventSink advised=True
+11:44:12.039 Set OPENCLOSE=1 hr=00000000
+11:48:00.758 KeyDown wParam=81 code0=[]
+11:48:00.786 RequestEdit op=0 ctxNil=False
+11:48:00.786 Edit op=0 text=[q]
+11:48:00.787   GetSel hr=00000000 rangeNil=False
+11:48:00.787   StartComp hr=00000000 compNil=False
+11:48:00.787   SetText hr=00000000
+11:48:00.790   RES hr=00000000 phr=00000000
+11:48:00.908 KeyDown wParam=32 code0=[q]
+11:48:00.908 RequestEdit op=1 ctxNil=False
+11:48:00.909 Edit op=1 text=[我]
+11:48:00.913   RES hr=00000000 phr=00000000
+11:48:01.324 KeyDown wParam=73 code0=[]
+11:48:01.338 RequestEdit op=0 ctxNil=False
+11:48:01.339 Edit op=0 text=[i]
+11:48:01.339   GetSel hr=00000000 rangeNil=False
+11:48:01.339   StartComp hr=00000000 compNil=False
+11:48:01.339   SetText hr=00000000
+11:48:01.344   RES hr=00000000 phr=00000000
+11:48:01.490 KeyDown wParam=77 code0=[i]
+11:48:01.491 RequestEdit op=0 ctxNil=False
+11:48:01.491 Edit op=0 text=[im]
+11:48:01.491   SetText2 hr=00000000
+11:48:01.492   RES hr=00000000 phr=00000000
+11:48:01.700 KeyDown wParam=89 code0=[im]
+11:48:01.701 RequestEdit op=0 ctxNil=False
+11:48:01.701 Edit op=0 text=[imy]
+11:48:01.701   SetText2 hr=00000000
+11:48:01.722   RES hr=00000000 phr=00000000
+11:48:01.839 KeyDown wParam=65 code0=[imy]
+11:48:01.839 RequestEdit op=0 ctxNil=False
+11:48:01.839 Edit op=0 text=[imya]
+11:48:01.840   SetText2 hr=00000000
+11:48:01.842   RES hr=00000000 phr=00000000
+11:48:02.333 KeyDown wParam=32 code0=[imya]
+11:48:02.334 RequestEdit op=1 ctxNil=False
+11:48:02.335 Edit op=1 text=[测试]
+11:48:02.339   RES hr=00000000 phr=00000000
+11:48:02.550 KeyDown wParam=82 code0=[]
+11:48:02.567 RequestEdit op=0 ctxNil=False
+11:48:02.567 Edit op=0 text=[r]
+11:48:02.568   GetSel hr=00000000 rangeNil=False
+11:48:02.568   StartComp hr=00000000 compNil=False
+11:48:02.568   SetText hr=00000000
+11:48:02.571   RES hr=00000000 phr=00000000
+11:48:02.661 KeyDown wParam=32 code0=[r]
+11:48:02.662 RequestEdit op=1 ctxNil=False
+11:48:02.663 Edit op=1 text=[的]
+11:48:02.666   RES hr=00000000 phr=00000000
+11:48:03.359 KeyDown wParam=74 code0=[]
+11:48:03.372 RequestEdit op=0 ctxNil=False
+11:48:03.372 Edit op=0 text=[j]
+11:48:03.373   GetSel hr=00000000 rangeNil=False
+11:48:03.373   StartComp hr=00000000 compNil=False
+11:48:03.373   SetText hr=00000000
+11:48:03.379   RES hr=00000000 phr=00000000
+11:48:03.449 KeyDown wParam=32 code0=[j]
+11:48:03.449 RequestEdit op=1 ctxNil=False
+11:48:03.449 Edit op=1 text=[是]
+11:48:03.451   RES hr=00000000 phr=00000000
+11:48:04.217 KeyDown wParam=16 code0=[]
+11:48:04.468 KeyDown wParam=78 code0=[]
+11:48:04.479 RequestEdit op=0 ctxNil=False
+11:48:04.480 Edit op=0 text=[n]
+11:48:04.480   GetSel hr=00000000 rangeNil=False
+11:48:04.480   StartComp hr=00000000 compNil=False
+11:48:04.481   SetText hr=00000000
+11:48:04.485   RES hr=00000000 phr=00000000
+11:48:04.636 KeyDown wParam=79 code0=[n]
+11:48:04.637 RequestEdit op=0 ctxNil=False
+11:48:04.637 Edit op=0 text=[no]
+11:48:04.638   SetText2 hr=00000000
+11:48:04.658   RES hr=00000000 phr=00000000
+11:48:04.891 KeyDown wParam=84 code0=[no]
+11:48:04.891 RequestEdit op=0 ctxNil=False
+11:48:04.891 Edit op=0 text=[not]
+11:48:04.891   SetText2 hr=00000000
+11:48:04.893   RES hr=00000000 phr=00000000
+11:48:04.995 KeyDown wParam=69 code0=[not]
+11:48:04.996 RequestEdit op=0 ctxNil=False
+11:48:04.996 Edit op=0 text=[note]
+11:48:04.996   SetText2 hr=00000000
+11:48:04.997   RES hr=00000000 phr=00000000
+11:48:06.195 KeyDown wParam=80 code0=[note]
+11:48:06.376 KeyDown wParam=65 code0=[note]
+11:48:06.510 KeyDown wParam=68 code0=[note]
+11:48:07.596 KeyDown wParam=16 code0=[note]
+11:48:09.027 KeyDown wParam=16 code0=[note]
+11:48:10.518 KeyDown wParam=91 code0=[note]
+11:48:10.743 KeyDown wParam=16 code0=[note]
+11:48:11.321 KeyDown wParam=17 code0=[note]
+11:52:09.186 Activate tid=24
+11:52:09.629 AdviseKeyEventSink advised=True
+11:52:09.630 Set OPENCLOSE=1 hr=00000000
+11:52:11.046 KeyDown wParam=82 code0=[]
+11:52:11.074 RequestEdit op=0 ctxNil=False
+11:52:11.074 Edit op=0 text=[r]
+11:52:11.074   GetSel hr=00000000 rangeNil=False
+11:52:11.075   StartComp hr=00000000 compNil=False
+11:52:11.075   SetText hr=00000000
+11:52:11.078   RES hr=00000000 phr=00000000
+11:52:11.152 KeyDown wParam=80 code0=[r]
+11:52:11.153 RequestEdit op=0 ctxNil=False
+11:52:11.153 Edit op=0 text=[rp]
+11:52:11.153   SetText2 hr=00000000
+11:52:11.156   RES hr=00000000 phr=00000000
+11:52:11.254 KeyDown wParam=86 code0=[rp]
+11:52:11.255 RequestEdit op=0 ctxNil=False
+11:52:11.255 Edit op=0 text=[rpv]
+11:52:11.255   SetText2 hr=00000000
+11:52:11.257   RES hr=00000000 phr=00000000
+11:52:11.363 KeyDown wParam=32 code0=[rpv]
+11:52:11.363 RequestEdit op=1 ctxNil=False
+11:52:11.363 Edit op=1 text=[按]
+11:52:11.365   RES hr=00000000 phr=00000000
+11:52:11.865 KeyDown wParam=71 code0=[]
+11:52:11.883 RequestEdit op=0 ctxNil=False
+11:52:11.883 Edit op=0 text=[g]
+11:52:11.884   GetSel hr=00000000 rangeNil=False
+11:52:11.884   StartComp hr=00000000 compNil=False
+11:52:11.885   SetText hr=00000000
+11:52:11.889   RES hr=00000000 phr=00000000
+11:52:11.988 KeyDown wParam=77 code0=[g]
+11:52:11.989 RequestEdit op=0 ctxNil=False
+11:52:11.989 Edit op=0 text=[gm]
+11:52:11.989   SetText2 hr=00000000
+11:52:11.991   RES hr=00000000 phr=00000000
+11:52:12.077 KeyDown wParam=32 code0=[gm]
+11:52:12.078 RequestEdit op=1 ctxNil=False
+11:52:12.078 Edit op=1 text=[现]
+11:52:12.079   RES hr=00000000 phr=00000000
+11:52:12.170 KeyDown wParam=68 code0=[]
+11:52:12.194 RequestEdit op=0 ctxNil=False
+11:52:12.195 Edit op=0 text=[d]
+11:52:12.195   GetSel hr=00000000 rangeNil=False
+11:52:12.195   StartComp hr=00000000 compNil=False
+11:52:12.196   SetText hr=00000000
+11:52:12.200   RES hr=00000000 phr=00000000
+11:52:12.281 KeyDown wParam=72 code0=[d]
+11:52:12.282 RequestEdit op=0 ctxNil=False
+11:52:12.282 Edit op=0 text=[dh]
+11:52:12.283   SetText2 hr=00000000
+11:52:12.296   RES hr=00000000 phr=00000000
+11:52:12.366 KeyDown wParam=70 code0=[dh]
+11:52:12.367 RequestEdit op=0 ctxNil=False
+11:52:12.367 Edit op=0 text=[dhf]
+11:52:12.367   SetText2 hr=00000000
+11:52:12.374   RES hr=00000000 phr=00000000
+11:52:12.456 KeyDown wParam=32 code0=[dhf]
+11:52:12.456 RequestEdit op=1 ctxNil=False
+11:52:12.456 Edit op=1 text=[在]
+11:52:12.459   RES hr=00000000 phr=00000000
+11:52:12.622 KeyDown wParam=80 code0=[]
+11:52:12.640 RequestEdit op=0 ctxNil=False
+11:52:12.640 Edit op=0 text=[p]
+11:52:12.641   GetSel hr=00000000 rangeNil=False
+11:52:12.641   StartComp hr=00000000 compNil=False
+11:52:12.641   SetText hr=00000000
+11:52:12.645   RES hr=00000000 phr=00000000
+11:52:12.734 KeyDown wParam=32 code0=[p]
+11:52:12.734 RequestEdit op=1 ctxNil=False
+11:52:12.734 Edit op=1 text=[这]
+11:52:12.735   RES hr=00000000 phr=00000000
+11:52:13.184 KeyDown wParam=83 code0=[]
+11:52:13.209 RequestEdit op=0 ctxNil=False
+11:52:13.209 Edit op=0 text=[s]
+11:52:13.210   GetSel hr=00000000 rangeNil=False
+11:52:13.210   StartComp hr=00000000 compNil=False
+11:52:13.211   SetText hr=00000000
+11:52:13.215   RES hr=00000000 phr=00000000
+11:52:13.264 KeyDown wParam=85 code0=[s]
+11:52:13.265 RequestEdit op=0 ctxNil=False
+11:52:13.266 Edit op=0 text=[su]
+11:52:13.267   SetText2 hr=00000000
+11:52:13.326   RES hr=00000000 phr=00000000
+11:52:13.365 KeyDown wParam=68 code0=[su]
+11:52:13.366 RequestEdit op=0 ctxNil=False
+11:52:13.366 Edit op=0 text=[sud]
+11:52:13.366   SetText2 hr=00000000
+11:52:13.498   RES hr=00000000 phr=00000000
+11:52:13.500 KeyDown wParam=32 code0=[sud]
+11:52:13.500 RequestEdit op=1 ctxNil=False
+11:52:13.500 Edit op=1 text=[样]
+11:52:13.501   RES hr=00000000 phr=00000000
+11:52:13.754 KeyDown wParam=80 code0=[]
+11:52:13.762 RequestEdit op=0 ctxNil=False
+11:52:13.763 Edit op=0 text=[p]
+11:52:13.763   GetSel hr=00000000 rangeNil=False
+11:52:13.763   StartComp hr=00000000 compNil=False
+11:52:13.763   SetText hr=00000000
+11:52:13.766   RES hr=00000000 phr=00000000
+11:52:13.883 KeyDown wParam=71 code0=[p]
+11:52:13.885 RequestEdit op=0 ctxNil=False
+11:52:13.885 Edit op=0 text=[pg]
+11:52:13.886   SetText2 hr=00000000
+11:52:13.890   RES hr=00000000 phr=00000000
+11:52:13.980 KeyDown wParam=78 code0=[pg]
+11:52:13.980 RequestEdit op=0 ctxNil=False
+11:52:13.981 Edit op=0 text=[pgn]
+11:52:13.981   SetText2 hr=00000000
+11:52:13.986   RES hr=00000000 phr=00000000
+11:52:14.094 KeyDown wParam=32 code0=[pgn]
+11:52:14.094 RequestEdit op=1 ctxNil=False
+11:52:14.095 Edit op=1 text=[写]
+11:52:14.098   RES hr=00000000 phr=00000000
+11:52:14.207 KeyDown wParam=87 code0=[]
+11:52:14.231 RequestEdit op=0 ctxNil=False
+11:52:14.231 Edit op=0 text=[w]
+11:52:14.232   GetSel hr=00000000 rangeNil=False
+11:52:14.232   StartComp hr=00000000 compNil=False
+11:52:14.232   SetText hr=00000000
+11:52:14.236   RES hr=00000000 phr=00000000
+11:52:14.352 KeyDown wParam=72 code0=[w]
+11:52:14.353 RequestEdit op=0 ctxNil=False
+11:52:14.353 Edit op=0 text=[wh]
+11:52:14.353   SetText2 hr=00000000
+11:52:14.355   RES hr=00000000 phr=00000000
+11:52:14.424 KeyDown wParam=32 code0=[wh]
+11:52:14.425 RequestEdit op=1 ctxNil=False
+11:52:14.425 Edit op=1 text=[个]
+11:52:14.428   RES hr=00000000 phr=00000000
+11:52:19.874 KeyDown wParam=8 code0=[]
+11:52:20.040 KeyDown wParam=8 code0=[]
+11:52:20.189 KeyDown wParam=8 code0=[]
+11:52:20.328 KeyDown wParam=8 code0=[]
+11:52:20.477 KeyDown wParam=8 code0=[]
+11:52:20.626 KeyDown wParam=8 code0=[]
+11:52:20.774 KeyDown wParam=8 code0=[]
+11:52:22.651 KeyDown wParam=87 code0=[]
+11:52:22.662 RequestEdit op=0 ctxNil=False
+11:52:22.663 Edit op=0 text=[w]
+11:52:22.663   GetSel hr=00000000 rangeNil=False
+11:52:22.663   StartComp hr=00000000 compNil=False
+11:52:22.663   SetText hr=00000000
+11:52:22.667   RES hr=00000000 phr=00000000
+11:52:22.810 KeyDown wParam=68 code0=[w]
+11:52:22.810 RequestEdit op=0 ctxNil=False
+11:52:22.811 Edit op=0 text=[wd]
+11:52:22.811   SetText2 hr=00000000
+11:52:22.813   RES hr=00000000 phr=00000000
+11:52:23.328 KeyDown wParam=84 code0=[wd]
+11:52:23.329 RequestEdit op=0 ctxNil=False
+11:52:23.330 Edit op=0 text=[wdt]
+11:52:23.330   SetText2 hr=00000000
+11:52:23.337   RES hr=00000000 phr=00000000
+11:52:23.530 KeyDown wParam=70 code0=[wdt]
+11:52:23.531 RequestEdit op=0 ctxNil=False
+11:52:23.533 Edit op=0 text=[wdtf]
+11:52:23.534   SetText2 hr=00000000
+11:52:23.542   RES hr=00000000 phr=00000000
+11:52:25.562 KeyDown wParam=49 code0=[wdtf]
+11:52:25.563 RequestEdit op=1 ctxNil=False
+11:52:25.564 Edit op=1 text=[优先]
+11:52:25.570   RES hr=00000000 phr=00000000
+11:52:29.088 KeyDown wParam=89 code0=[]
+11:52:29.122 RequestEdit op=0 ctxNil=False
+11:52:29.123 Edit op=0 text=[y]
+11:52:29.123   GetSel hr=00000000 rangeNil=False
+11:52:29.124   StartComp hr=00000000 compNil=False
+11:52:29.124   SetText hr=00000000
+11:52:29.131   RES hr=00000000 phr=00000000
+11:52:29.289 KeyDown wParam=78 code0=[y]
+11:52:29.292 RequestEdit op=0 ctxNil=False
+11:52:29.293 Edit op=0 text=[yn]
+11:52:29.293   SetText2 hr=00000000
+11:52:29.298   RES hr=00000000 phr=00000000
+11:52:29.561 KeyDown wParam=71 code0=[yn]
+11:52:29.562 RequestEdit op=0 ctxNil=False
+11:52:29.562 Edit op=0 text=[yng]
+11:52:29.562   SetText2 hr=00000000
+11:52:29.587   RES hr=00000000 phr=00000000
+11:52:29.710 KeyDown wParam=75 code0=[yng]
+11:52:29.711 RequestEdit op=0 ctxNil=False
+11:52:29.712 Edit op=0 text=[yngk]
+11:52:29.712   SetText2 hr=00000000
+11:52:29.714   RES hr=00000000 phr=00000000
+11:52:31.431 KeyDown wParam=8 code0=[yngk]
+11:52:31.431 RequestEdit op=0 ctxNil=False
+11:52:31.432 Edit op=0 text=[yng]
+11:52:31.432   SetText2 hr=00000000
+11:52:31.435   RES hr=00000000 phr=00000000
+11:52:31.588 KeyDown wParam=8 code0=[yng]
+11:52:31.590 RequestEdit op=0 ctxNil=False
+11:52:31.590 Edit op=0 text=[yn]
+11:52:31.591   SetText2 hr=00000000
+11:52:31.593   RES hr=00000000 phr=00000000
+11:52:31.935 KeyDown wParam=88 code0=[yn]
+11:52:31.936 RequestEdit op=0 ctxNil=False
+11:52:31.936 Edit op=0 text=[ynx]
+11:52:31.936   SetText2 hr=00000000
+11:52:31.956   RES hr=00000000 phr=00000000
+11:52:32.089 KeyDown wParam=69 code0=[ynx]
+11:52:32.090 RequestEdit op=0 ctxNil=False
+11:52:32.090 Edit op=0 text=[ynxe]
+11:52:32.090   SetText2 hr=00000000
+11:52:32.099   RES hr=00000000 phr=00000000
+11:52:32.725 KeyDown wParam=32 code0=[ynxe]
+11:52:32.725 RequestEdit op=1 ctxNil=False
+11:52:32.725 Edit op=1 text=[词组]
+11:52:32.727   RES hr=00000000 phr=00000000
+11:52:37.295 KeyDown wParam=68 code0=[]
+11:52:37.305 RequestEdit op=0 ctxNil=False
+11:52:37.306 Edit op=0 text=[d]
+11:52:37.306   GetSel hr=00000000 rangeNil=False
+11:52:37.306   StartComp hr=00000000 compNil=False
+11:52:37.306   SetText hr=00000000
+11:52:37.311   RES hr=00000000 phr=00000000
+11:52:37.461 KeyDown wParam=68 code0=[d]
+11:52:37.462 RequestEdit op=0 ctxNil=False
+11:52:37.463 Edit op=0 text=[dd]
+11:52:37.463   SetText2 hr=00000000
+11:52:37.472   RES hr=00000000 phr=00000000
+11:52:37.691 KeyDown wParam=71 code0=[dd]
+11:52:37.692 RequestEdit op=0 ctxNil=False
+11:52:37.692 Edit op=0 text=[ddg]
+11:52:37.692   SetText2 hr=00000000
+11:52:37.708   RES hr=00000000 phr=00000000
+11:52:37.885 KeyDown wParam=70 code0=[ddg]
+11:52:37.885 RequestEdit op=0 ctxNil=False
+11:52:37.886 Edit op=0 text=[ddgf]
+11:52:37.886   SetText2 hr=00000000
+11:52:37.897   RES hr=00000000 phr=00000000
+11:52:38.476 KeyDown wParam=32 code0=[ddgf]
+11:52:38.476 RequestEdit op=1 ctxNil=False
+11:52:38.476 Edit op=1 text=[大于]
+11:52:38.478   RES hr=00000000 phr=00000000
+11:52:38.910 KeyDown wParam=85 code0=[]
+11:52:38.943 RequestEdit op=0 ctxNil=False
+11:52:38.943 Edit op=0 text=[u]
+11:52:38.944   GetSel hr=00000000 rangeNil=False
+11:52:38.945   StartComp hr=00000000 compNil=False
+11:52:38.945   SetText hr=00000000
+11:52:38.949   RES hr=00000000 phr=00000000
+11:52:39.076 KeyDown wParam=74 code0=[u]
+11:52:39.077 RequestEdit op=0 ctxNil=False
+11:52:39.077 Edit op=0 text=[uj]
+11:52:39.077   SetText2 hr=00000000
+11:52:39.090   RES hr=00000000 phr=00000000
+11:52:39.189 KeyDown wParam=70 code0=[uj]
+11:52:39.189 RequestEdit op=0 ctxNil=False
+11:52:39.190 Edit op=0 text=[ujf]
+11:52:39.191   SetText2 hr=00000000
+11:52:39.226   RES hr=00000000 phr=00000000
+11:52:39.278 KeyDown wParam=74 code0=[ujf]
+11:52:39.278 RequestEdit op=0 ctxNil=False
+11:52:39.278 Edit op=0 text=[ujfj]
+11:52:39.279   SetText2 hr=00000000
+11:52:39.327   RES hr=00000000 phr=00000000
+11:52:39.803 KeyDown wParam=32 code0=[ujfj]
+11:52:39.803 RequestEdit op=1 ctxNil=False
+11:52:39.804 Edit op=1 text=[单]
+11:52:39.808   RES hr=00000000 phr=00000000
+11:52:40.001 KeyDown wParam=87 code0=[]
+11:52:40.013 RequestEdit op=0 ctxNil=False
+11:52:40.014 Edit op=0 text=[w]
+11:52:40.014   GetSel hr=00000000 rangeNil=False
+11:52:40.014   StartComp hr=00000000 compNil=False
+11:52:40.014   SetText hr=00000000
+11:52:40.018   RES hr=00000000 phr=00000000
+11:52:40.106 KeyDown wParam=72 code0=[w]
+11:52:40.107 RequestEdit op=0 ctxNil=False
+11:52:40.108 Edit op=0 text=[wh]
+11:52:40.108   SetText2 hr=00000000
+11:52:40.110   RES hr=00000000 phr=00000000
+11:52:40.185 KeyDown wParam=32 code0=[wh]
+11:52:40.186 RequestEdit op=1 ctxNil=False
+11:52:40.186 Edit op=1 text=[个]
+11:52:40.187   RES hr=00000000 phr=00000000
+11:52:40.756 KeyDown wParam=80 code0=[]
+11:52:40.782 RequestEdit op=0 ctxNil=False
+11:52:40.783 Edit op=0 text=[p]
+11:52:40.783   GetSel hr=00000000 rangeNil=False
+11:52:40.783   StartComp hr=00000000 compNil=False
+11:52:40.784   SetText hr=00000000
+11:52:40.790   RES hr=00000000 phr=00000000
+11:52:40.955 KeyDown wParam=66 code0=[p]
+11:52:40.955 RequestEdit op=0 ctxNil=False
+11:52:40.955 Edit op=0 text=[pb]
+11:52:40.956   SetText2 hr=00000000
+11:52:40.959   RES hr=00000000 phr=00000000
+11:52:41.458 KeyDown wParam=32 code0=[pb]
+11:52:41.459 RequestEdit op=1 ctxNil=False
+11:52:41.460 Edit op=1 text=[字]
+11:52:41.463   RES hr=00000000 phr=00000000
+11:52:44.550 KeyDown wParam=36 code0=[]
+11:52:45.253 KeyDown wParam=76 code0=[]
+11:52:45.268 RequestEdit op=0 ctxNil=False
+11:52:45.269 Edit op=0 text=[l]
+11:52:45.269   GetSel hr=00000000 rangeNil=False
+11:52:45.270   StartComp hr=00000000 compNil=False
+11:52:45.270   SetText hr=00000000
+11:52:45.277   RES hr=00000000 phr=00000000
+11:52:45.399 KeyDown wParam=87 code0=[l]
+11:52:45.399 RequestEdit op=0 ctxNil=False
+11:52:45.400 Edit op=0 text=[lw]
+11:52:45.400   SetText2 hr=00000000
+11:52:45.403   RES hr=00000000 phr=00000000
+11:52:45.550 KeyDown wParam=84 code0=[lw]
+11:52:45.551 RequestEdit op=0 ctxNil=False
+11:52:45.552 Edit op=0 text=[lwt]
+11:52:45.552   SetText2 hr=00000000
+11:52:45.595   RES hr=00000000 phr=00000000
+11:52:45.697 KeyDown wParam=89 code0=[lwt]
+11:52:45.697 RequestEdit op=0 ctxNil=False
+11:52:45.698 Edit op=0 text=[lwty]
+11:52:45.699   SetText2 hr=00000000
+11:52:45.710   RES hr=00000000 phr=00000000
+11:52:46.162 KeyDown wParam=32 code0=[lwty]
+11:52:46.163 RequestEdit op=1 ctxNil=False
+11:52:46.163 Edit op=1 text=[输入]
+11:52:46.164   RES hr=00000000 phr=00000000
+11:52:46.954 KeyDown wParam=74 code0=[]
+11:52:46.961 RequestEdit op=0 ctxNil=False
+11:52:46.961 Edit op=0 text=[j]
+11:52:46.962   GetSel hr=00000000 rangeNil=False
+11:52:46.962   StartComp hr=00000000 compNil=False
+11:52:46.962   SetText hr=00000000
+11:52:46.965   RES hr=00000000 phr=00000000
+11:52:47.070 KeyDown wParam=70 code0=[j]
+11:52:47.072 RequestEdit op=0 ctxNil=False
+11:52:47.072 Edit op=0 text=[jf]
+11:52:47.073   SetText2 hr=00000000
+11:52:47.112   RES hr=00000000 phr=00000000
+11:52:47.199 KeyDown wParam=32 code0=[jf]
+11:52:47.200 RequestEdit op=1 ctxNil=False
+11:52:47.201 Edit op=1 text=[时]
+11:52:47.203   RES hr=00000000 phr=00000000
+11:52:47.464 KeyDown wParam=188 code0=[]
+11:52:50.919 KeyDown wParam=35 code0=[]
+11:52:52.176 KeyDown wParam=188 code0=[]
+11:52:52.880 KeyDown wParam=86 code0=[]
+11:52:52.892 RequestEdit op=0 ctxNil=False
+11:52:52.893 Edit op=0 text=[v]
+11:52:52.894   GetSel hr=00000000 rangeNil=False
+11:52:52.894   StartComp hr=00000000 compNil=False
+11:52:52.895   SetText hr=00000000
+11:52:52.899   RES hr=00000000 phr=00000000
+11:52:52.987 KeyDown wParam=75 code0=[v]
+11:52:52.987 RequestEdit op=0 ctxNil=False
+11:52:52.989 Edit op=0 text=[vk]
+11:52:52.989   SetText2 hr=00000000
+11:52:52.990   RES hr=00000000 phr=00000000
+11:52:53.092 KeyDown wParam=32 code0=[vk]
+11:52:53.093 RequestEdit op=1 ctxNil=False
+11:52:53.094 Edit op=1 text=[如]
+11:52:53.095   RES hr=00000000 phr=00000000
+11:52:53.785 KeyDown wParam=84 code0=[]
+11:52:53.840 RequestEdit op=0 ctxNil=False
+11:52:53.840 Edit op=0 text=[t]
+11:52:53.841   GetSel hr=00000000 rangeNil=False
+11:52:53.841   StartComp hr=00000000 compNil=False
+11:52:53.841   SetText hr=00000000
+11:52:53.845   RES hr=00000000 phr=00000000
+11:52:53.924 KeyDown wParam=77 code0=[t]
+11:52:53.925 RequestEdit op=0 ctxNil=False
+11:52:53.926 Edit op=0 text=[tm]
+11:52:53.926   SetText2 hr=00000000
+11:52:53.928   RES hr=00000000 phr=00000000
+11:52:54.080 KeyDown wParam=87 code0=[tm]
+11:52:54.081 RequestEdit op=0 ctxNil=False
+11:52:54.081 Edit op=0 text=[tmw]
+11:52:54.081   SetText2 hr=00000000
+11:52:54.083   RES hr=00000000 phr=00000000
+11:52:55.812 KeyDown wParam=8 code0=[tmw]
+11:52:55.813 RequestEdit op=0 ctxNil=False
+11:52:55.813 Edit op=0 text=[tm]
+11:52:55.814   SetText2 hr=00000000
+11:52:55.816   RES hr=00000000 phr=00000000
+11:52:55.993 KeyDown wParam=71 code0=[tm]
+11:52:55.994 RequestEdit op=0 ctxNil=False
+11:52:55.994 Edit op=0 text=[tmg]
+11:52:55.994   SetText2 hr=00000000
+11:52:55.996   RES hr=00000000 phr=00000000
+11:52:56.495 KeyDown wParam=32 code0=[tmg]
+11:52:56.495 RequestEdit op=1 ctxNil=False
+11:52:56.495 Edit op=1 text=[微]
+11:52:56.496   RES hr=00000000 phr=00000000
+11:52:56.775 KeyDown wParam=87 code0=[]
+11:52:56.801 RequestEdit op=0 ctxNil=False
+11:52:56.802 Edit op=0 text=[w]
+11:52:56.802   GetSel hr=00000000 rangeNil=False
+11:52:56.802   StartComp hr=00000000 compNil=False
+11:52:56.803   SetText hr=00000000
+11:52:56.807   RES hr=00000000 phr=00000000
+11:52:56.961 KeyDown wParam=89 code0=[w]
+11:52:56.963 RequestEdit op=0 ctxNil=False
+11:52:56.963 Edit op=0 text=[wy]
+11:52:56.963   SetText2 hr=00000000
+11:52:56.965   RES hr=00000000 phr=00000000
+11:52:57.488 KeyDown wParam=32 code0=[wy]
+11:52:57.488 RequestEdit op=1 ctxNil=False
+11:52:57.488 Edit op=1 text=[信]
+11:52:57.490   RES hr=00000000 phr=00000000
+11:52:59.064 KeyDown wParam=80 code0=[]
+11:52:59.091 RequestEdit op=0 ctxNil=False
+11:52:59.092 Edit op=0 text=[p]
+11:52:59.093   GetSel hr=00000000 rangeNil=False
+11:52:59.094   StartComp hr=00000000 compNil=False
+11:52:59.095   SetText hr=00000000
+11:52:59.107   RES hr=00000000 phr=00000000
+11:52:59.194 KeyDown wParam=32 code0=[p]
+11:52:59.195 RequestEdit op=1 ctxNil=False
+11:52:59.195 Edit op=1 text=[这]
+11:52:59.198   RES hr=00000000 phr=00000000
+11:52:59.484 KeyDown wParam=71 code0=[]
+11:52:59.504 RequestEdit op=0 ctxNil=False
+11:52:59.504 Edit op=0 text=[g]
+11:52:59.505   GetSel hr=00000000 rangeNil=False
+11:52:59.505   StartComp hr=00000000 compNil=False
+11:52:59.506   SetText hr=00000000
+11:52:59.512   RES hr=00000000 phr=00000000
+11:52:59.623 KeyDown wParam=77 code0=[g]
+11:52:59.625 RequestEdit op=0 ctxNil=False
+11:52:59.626 Edit op=0 text=[gm]
+11:52:59.626   SetText2 hr=00000000
+11:52:59.628   RES hr=00000000 phr=00000000
+11:52:59.703 KeyDown wParam=87 code0=[gm]
+11:52:59.704 RequestEdit op=0 ctxNil=False
+11:52:59.704 Edit op=0 text=[gmw]
+11:52:59.705   SetText2 hr=00000000
+11:52:59.708   RES hr=00000000 phr=00000000
+11:52:59.840 KeyDown wParam=87 code0=[gmw]
+11:52:59.841 RequestEdit op=0 ctxNil=False
+11:52:59.841 Edit op=0 text=[gmww]
+11:52:59.842   SetText2 hr=00000000
+11:52:59.845   RES hr=00000000 phr=00000000
+11:52:59.948 KeyDown wParam=32 code0=[gmww]
+11:52:59.948 RequestEdit op=1 ctxNil=False
+11:52:59.948 Edit op=1 text=[两]
+11:52:59.951   RES hr=00000000 phr=00000000
+11:53:00.101 KeyDown wParam=87 code0=[]
+11:53:00.132 RequestEdit op=0 ctxNil=False
+11:53:00.132 Edit op=0 text=[w]
+11:53:00.133   GetSel hr=00000000 rangeNil=False
+11:53:00.133   StartComp hr=00000000 compNil=False
+11:53:00.133   SetText hr=00000000
+11:53:00.137   RES hr=00000000 phr=00000000
+11:53:00.232 KeyDown wParam=72 code0=[w]
+11:53:00.233 RequestEdit op=0 ctxNil=False
+11:53:00.233 Edit op=0 text=[wh]
+11:53:00.233   SetText2 hr=00000000
+11:53:00.236   RES hr=00000000 phr=00000000
+11:53:00.338 KeyDown wParam=32 code0=[wh]
+11:53:00.338 RequestEdit op=1 ctxNil=False
+11:53:00.339 Edit op=1 text=[个]
+11:53:00.343   RES hr=00000000 phr=00000000
+11:53:00.603 KeyDown wParam=80 code0=[]
+11:53:00.612 RequestEdit op=0 ctxNil=False
+11:53:00.612 Edit op=0 text=[p]
+11:53:00.612   GetSel hr=00000000 rangeNil=False
+11:53:00.613   StartComp hr=00000000 compNil=False
+11:53:00.613   SetText hr=00000000
+11:53:00.616   RES hr=00000000 phr=00000000
+11:53:00.821 KeyDown wParam=66 code0=[p]
+11:53:00.822 RequestEdit op=0 ctxNil=False
+11:53:00.823 Edit op=0 text=[pb]
+11:53:00.823   SetText2 hr=00000000
+11:53:00.828   RES hr=00000000 phr=00000000
+11:53:01.018 KeyDown wParam=32 code0=[pb]
+11:53:01.019 RequestEdit op=1 ctxNil=False
+11:53:01.019 Edit op=1 text=[字]
+11:53:01.022   RES hr=00000000 phr=00000000
+11:53:02.054 KeyDown wParam=188 code0=[]
+11:53:04.415 KeyDown wParam=87 code0=[]
+11:53:04.426 RequestEdit op=0 ctxNil=False
+11:53:04.427 Edit op=0 text=[w]
+11:53:04.427   GetSel hr=00000000 rangeNil=False
+11:53:04.427   StartComp hr=00000000 compNil=False
+11:53:04.428   SetText hr=00000000
+11:53:04.431   RES hr=00000000 phr=00000000
+11:53:04.555 KeyDown wParam=68 code0=[w]
+11:53:04.556 RequestEdit op=0 ctxNil=False
+11:53:04.556 Edit op=0 text=[wd]
+11:53:04.556   SetText2 hr=00000000
+11:53:04.559   RES hr=00000000 phr=00000000
+11:53:04.822 KeyDown wParam=84 code0=[wd]
+11:53:04.823 RequestEdit op=0 ctxNil=False
+11:53:04.824 Edit op=0 text=[wdt]
+11:53:04.825   SetText2 hr=00000000
+11:53:04.832   RES hr=00000000 phr=00000000
+11:53:06.066 KeyDown wParam=70 code0=[wdt]
+11:53:06.066 RequestEdit op=0 ctxNil=False
+11:53:06.067 Edit op=0 text=[wdtf]
+11:53:06.067   SetText2 hr=00000000
+11:53:06.070   RES hr=00000000 phr=00000000
+11:53:06.638 KeyDown wParam=32 code0=[wdtf]
+11:53:06.638 RequestEdit op=1 ctxNil=False
+11:53:06.640 Edit op=1 text=[优先]
+11:53:06.643   RES hr=00000000 phr=00000000
+11:53:07.008 KeyDown wParam=89 code0=[]
+11:53:07.020 RequestEdit op=0 ctxNil=False
+11:53:07.020 Edit op=0 text=[y]
+11:53:07.020   GetSel hr=00000000 rangeNil=False
+11:53:07.020   StartComp hr=00000000 compNil=False
+11:53:07.021   SetText hr=00000000
+11:53:07.024   RES hr=00000000 phr=00000000
+11:53:07.193 KeyDown wParam=78 code0=[y]
+11:53:07.197 RequestEdit op=0 ctxNil=False
+11:53:07.197 Edit op=0 text=[yn]
+11:53:07.198   SetText2 hr=00000000
+11:53:07.203   RES hr=00000000 phr=00000000
+11:53:07.315 KeyDown wParam=71 code0=[yn]
+11:53:07.316 RequestEdit op=0 ctxNil=False
+11:53:07.317 Edit op=0 text=[yng]
+11:53:07.317   SetText2 hr=00000000
+11:53:07.320   RES hr=00000000 phr=00000000
+11:53:07.403 KeyDown wParam=75 code0=[yng]
+11:53:07.404 RequestEdit op=0 ctxNil=False
+11:53:07.405 Edit op=0 text=[yngk]
+11:53:07.405   SetText2 hr=00000000
+11:53:07.409   RES hr=00000000 phr=00000000
+11:53:07.850 KeyDown wParam=32 code0=[yngk]
+11:53:07.851 RequestEdit op=1 ctxNil=False
+11:53:07.852 Edit op=1 text=[词]
+11:53:07.855   RES hr=00000000 phr=00000000
+11:53:08.038 KeyDown wParam=88 code0=[]
+11:53:08.048 RequestEdit op=0 ctxNil=False
+11:53:08.048 Edit op=0 text=[x]
+11:53:08.049   GetSel hr=00000000 rangeNil=False
+11:53:08.049   StartComp hr=00000000 compNil=False
+11:53:08.049   SetText hr=00000000
+11:53:08.054   RES hr=00000000 phr=00000000
+11:53:08.250 KeyDown wParam=69 code0=[x]
+11:53:08.251 RequestEdit op=0 ctxNil=False
+11:53:08.252 Edit op=0 text=[xe]
+11:53:08.253   SetText2 hr=00000000
+11:53:08.308   RES hr=00000000 phr=00000000
+11:53:08.427 KeyDown wParam=71 code0=[xe]
+11:53:08.428 RequestEdit op=0 ctxNil=False
+11:53:08.429 Edit op=0 text=[xeg]
+11:53:08.429   SetText2 hr=00000000
+11:53:08.520   RES hr=00000000 phr=00000000
+11:53:08.623 KeyDown wParam=32 code0=[xeg]
+11:53:08.623 RequestEdit op=1 ctxNil=False
+11:53:08.624 Edit op=1 text=[组]
+11:53:08.628   RES hr=00000000 phr=00000000
+11:53:10.214 KeyDown wParam=13 code0=[]
+11:53:11.575 KeyDown wParam=91 code0=[]
+12:52:44.889 Activate tid=88
+12:52:45.389 AdviseKeyEventSink advised=True
+12:52:45.397 Set OPENCLOSE=1 hr=00000000
+12:52:51.164 Activate tid=88
+12:52:51.623 AdviseKeyEventSink advised=True
+12:52:51.625 Set OPENCLOSE=1 hr=00000000
+12:55:00.751 KeyDown wParam=84 code0=[]
+12:55:00.802 RequestEdit op=0 ctxNil=False
+12:55:00.803 Edit op=0 text=[t]
+12:55:00.803   GetSel hr=00000000 rangeNil=False
+12:55:00.804   StartComp hr=00000000 compNil=False
+12:55:00.804   SetText hr=00000000
+12:55:00.810   RES hr=00000000 phr=00000000
+12:55:00.911 KeyDown wParam=71 code0=[t]
+12:55:00.915 RequestEdit op=0 ctxNil=False
+12:55:00.916 Edit op=0 text=[tg]
+12:55:00.917   SetText2 hr=00000000
+12:55:00.923   RES hr=00000000 phr=00000000
+12:55:01.121 KeyDown wParam=85 code0=[tg]
+12:55:01.122 RequestEdit op=0 ctxNil=False
+12:55:01.122 Edit op=0 text=[tgu]
+12:55:01.122   SetText2 hr=00000000
+12:55:01.124   RES hr=00000000 phr=00000000
+12:55:01.214 KeyDown wParam=83 code0=[tgu]
+12:55:01.215 RequestEdit op=0 ctxNil=False
+12:55:01.215 Edit op=0 text=[tgus]
+12:55:01.215   SetText2 hr=00000000
+12:55:01.227   RES hr=00000000 phr=00000000
+12:55:01.814 KeyDown wParam=32 code0=[tgus]
+12:55:01.815 RequestEdit op=1 ctxNil=False
+12:55:01.815 Edit op=1 text=[重新]
+12:55:01.817   RES hr=00000000 phr=00000000
+12:55:01.989 KeyDown wParam=80 code0=[]
+12:55:02.014 RequestEdit op=0 ctxNil=False
+12:55:02.015 Edit op=0 text=[p]
+12:55:02.016   GetSel hr=00000000 rangeNil=False
+12:55:02.016   StartComp hr=00000000 compNil=False
+12:55:02.016   SetText hr=00000000
+12:55:02.019   RES hr=00000000 phr=00000000
+12:55:02.065 KeyDown wParam=71 code0=[p]
+12:55:02.066 RequestEdit op=0 ctxNil=False
+12:55:02.066 Edit op=0 text=[pg]
+12:55:02.067   SetText2 hr=00000000
+12:55:02.069   RES hr=00000000 phr=00000000
+12:55:02.205 KeyDown wParam=78 code0=[pg]
+12:55:02.206 RequestEdit op=0 ctxNil=False
+12:55:02.207 Edit op=0 text=[pgn]
+12:55:02.208   SetText2 hr=00000000
+12:55:02.212   RES hr=00000000 phr=00000000
+12:55:02.336 KeyDown wParam=32 code0=[pgn]
+12:55:02.337 RequestEdit op=1 ctxNil=False
+12:55:02.337 Edit op=1 text=[写]
+12:55:02.339   RES hr=00000000 phr=00000000
+12:55:02.446 KeyDown wParam=87 code0=[]
+12:55:02.476 RequestEdit op=0 ctxNil=False
+12:55:02.476 Edit op=0 text=[w]
+12:55:02.476   GetSel hr=00000000 rangeNil=False
+12:55:02.477   StartComp hr=00000000 compNil=False
+12:55:02.477   SetText hr=00000000
+12:55:02.481   RES hr=00000000 phr=00000000
+12:55:02.577 KeyDown wParam=72 code0=[w]
+12:55:02.579 RequestEdit op=0 ctxNil=False
+12:55:02.579 Edit op=0 text=[wh]
+12:55:02.580   SetText2 hr=00000000
+12:55:02.583   RES hr=00000000 phr=00000000
+12:55:02.641 KeyDown wParam=32 code0=[wh]
+12:55:02.641 RequestEdit op=1 ctxNil=False
+12:55:02.641 Edit op=1 text=[个]
+12:55:02.643   RES hr=00000000 phr=00000000
+12:55:03.069 KeyDown wParam=16 code0=[]
+12:55:03.187 KeyDown wParam=82 code0=[]
+12:55:03.211 RequestEdit op=0 ctxNil=False
+12:55:03.212 Edit op=0 text=[r]
+12:55:03.212   GetSel hr=00000000 rangeNil=False
+12:55:03.212   StartComp hr=00000000 compNil=False
+12:55:03.213   SetText hr=00000000
+12:55:03.218   RES hr=00000000 phr=00000000
+12:55:03.329 KeyDown wParam=69 code0=[r]
+12:55:03.331 RequestEdit op=0 ctxNil=False
+12:55:03.332 Edit op=0 text=[re]
+12:55:03.333   SetText2 hr=00000000
+12:55:03.340   RES hr=00000000 phr=00000000
+12:55:03.555 KeyDown wParam=65 code0=[re]
+12:55:03.556 RequestEdit op=0 ctxNil=False
+12:55:03.557 Edit op=0 text=[rea]
+12:55:03.558   SetText2 hr=00000000
+12:55:03.615   RES hr=00000000 phr=00000000
+12:55:03.698 KeyDown wParam=68 code0=[rea]
+12:55:03.698 RequestEdit op=0 ctxNil=False
+12:55:03.699 Edit op=0 text=[read]
+12:55:03.699   SetText2 hr=00000000
+12:55:03.701   RES hr=00000000 phr=00000000
+12:55:04.042 KeyDown wParam=77 code0=[read]
+12:55:04.234 KeyDown wParam=69 code0=[read]
+12:55:05.132 KeyDown wParam=16 code0=[read]
+12:55:05.673 KeyDown wParam=8 code0=[read]
+12:55:05.673 RequestEdit op=0 ctxNil=False
+12:55:05.674 Edit op=0 text=[rea]
+12:55:05.674   SetText2 hr=00000000
+12:55:05.683   RES hr=00000000 phr=00000000
+12:55:05.901 KeyDown wParam=8 code0=[rea]
+12:55:05.901 RequestEdit op=0 ctxNil=False
+12:55:05.902 Edit op=0 text=[re]
+12:55:05.902   SetText2 hr=00000000
+12:55:05.905   RES hr=00000000 phr=00000000
+12:55:06.068 KeyDown wParam=8 code0=[re]
+12:55:06.079 RequestEdit op=0 ctxNil=False
+12:55:06.079 Edit op=0 text=[r]
+12:55:06.079   SetText2 hr=00000000
+12:55:06.082   RES hr=00000000 phr=00000000
+12:55:06.387 KeyDown wParam=8 code0=[r]
+12:55:06.387 RequestEdit op=2 ctxNil=False
+12:55:06.388 Edit op=2 text=[]
+12:55:06.390   RES hr=00000000 phr=00000000
+12:55:08.388 KeyDown wParam=16 code0=[]
+12:55:09.324 KeyDown wParam=16 code0=[]
+12:55:09.471 KeyDown wParam=82 code0=[]
+12:55:09.503 RequestEdit op=0 ctxNil=False
+12:55:09.503 Edit op=0 text=[r]
+12:55:09.504   GetSel hr=00000000 rangeNil=False
+12:55:09.505   StartComp hr=00000000 compNil=False
+12:55:09.505   SetText hr=00000000
+12:55:09.512   RES hr=00000000 phr=00000000
+12:55:09.613 KeyDown wParam=69 code0=[r]
+12:55:09.614 RequestEdit op=0 ctxNil=False
+12:55:09.615 Edit op=0 text=[re]
+12:55:09.615   SetText2 hr=00000000
+12:55:09.621   RES hr=00000000 phr=00000000
+12:55:09.910 KeyDown wParam=65 code0=[re]
+12:55:09.911 RequestEdit op=0 ctxNil=False
+12:55:09.911 Edit op=0 text=[rea]
+12:55:09.911   SetText2 hr=00000000
+12:55:09.913   RES hr=00000000 phr=00000000
+12:55:10.018 KeyDown wParam=68 code0=[rea]
+12:55:10.019 RequestEdit op=0 ctxNil=False
+12:55:10.019 Edit op=0 text=[read]
+12:55:10.020   SetText2 hr=00000000
+12:55:10.024   RES hr=00000000 phr=00000000
+12:55:10.720 KeyDown wParam=8 code0=[read]
+12:55:10.721 RequestEdit op=0 ctxNil=False
+12:55:10.721 Edit op=0 text=[rea]
+12:55:10.721   SetText2 hr=00000000
+12:55:10.725   RES hr=00000000 phr=00000000
+12:55:10.869 KeyDown wParam=8 code0=[rea]
+12:55:10.869 RequestEdit op=0 ctxNil=False
+12:55:10.870 Edit op=0 text=[re]
+12:55:10.870   SetText2 hr=00000000
+12:55:10.872   RES hr=00000000 phr=00000000
+12:55:11.017 KeyDown wParam=8 code0=[re]
+12:55:11.030 RequestEdit op=0 ctxNil=False
+12:55:11.030 Edit op=0 text=[r]
+12:55:11.030   SetText2 hr=00000000
+12:55:11.033   RES hr=00000000 phr=00000000
+12:55:11.220 KeyDown wParam=8 code0=[r]
+12:55:11.220 RequestEdit op=2 ctxNil=False
+12:55:11.221 Edit op=2 text=[]
+12:55:11.222   RES hr=00000000 phr=00000000
+12:55:12.739 KeyDown wParam=20 code0=[]
+12:55:13.229 KeyDown wParam=82 code0=[]
+12:55:13.254 RequestEdit op=0 ctxNil=False
+12:55:13.254 Edit op=0 text=[r]
+12:55:13.254   GetSel hr=00000000 rangeNil=False
+12:55:13.255   StartComp hr=00000000 compNil=False
+12:55:13.255   SetText hr=00000000
+12:55:13.261   RES hr=00000000 phr=00000000
+12:55:13.399 KeyDown wParam=69 code0=[r]
+12:55:13.400 RequestEdit op=0 ctxNil=False
+12:55:13.400 Edit op=0 text=[re]
+12:55:13.401   SetText2 hr=00000000
+12:55:13.404   RES hr=00000000 phr=00000000
+12:55:14.176 KeyDown wParam=8 code0=[re]
+12:55:14.198 RequestEdit op=0 ctxNil=False
+12:55:14.199 Edit op=0 text=[r]
+12:55:14.199   SetText2 hr=00000000
+12:55:14.201   RES hr=00000000 phr=00000000
+12:55:14.306 KeyDown wParam=8 code0=[r]
+12:55:14.307 RequestEdit op=2 ctxNil=False
+12:55:14.307 Edit op=2 text=[]
+12:55:14.310   RES hr=00000000 phr=00000000
+12:55:15.519 KeyDown wParam=20 code0=[]

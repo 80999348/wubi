@@ -1,0 +1,76 @@
+13:05:25.832 Activate tid=56
+13:05:27.048 AdviseKeyEventSink advised=True
+13:05:27.807 Set OPENCLOSE=1 hr=00000000
+13:05:54.850 Activate tid=24
+13:05:55.835 AdviseKeyEventSink advised=True
+13:05:55.835 Set OPENCLOSE=1 hr=00000000
+13:06:11.140 Activate tid=56
+13:06:11.809 AdviseKeyEventSink advised=True
+13:06:11.810 Set OPENCLOSE=1 hr=00000000
+13:06:13.433 Activate tid=24
+13:06:14.084 AdviseKeyEventSink advised=True
+13:06:14.085 Set OPENCLOSE=1 hr=00000000
+13:06:36.976 Activate tid=24
+13:06:38.142 AdviseKeyEventSink advised=True
+13:06:38.143 Set OPENCLOSE=1 hr=00000000
+13:06:43.343 Activate tid=56
+13:06:45.642 AdviseKeyEventSink advised=True
+13:06:45.645 Set OPENCLOSE=1 hr=00000000
+13:06:58.267 Activate tid=56
+13:06:59.247 AdviseKeyEventSink advised=True
+13:06:59.247 Set OPENCLOSE=1 hr=00000000
+13:10:52.200 Activate tid=56
+13:10:52.619 AdviseKeyEventSink advised=True
+13:10:52.647 Set OPENCLOSE=1 hr=00000000
+13:33:28.266 Activate tid=88
+13:33:28.691 AdviseKeyEventSink advised=True
+13:33:28.692 Set OPENCLOSE=1 hr=00000000
+13:33:31.422 TestKey wParam=87 eat=1
+13:33:31.425 KeyDown wParam=87 code0=[] cn=True
+13:33:31.471 RequestEdit op=0 ctxNil=False
+13:33:31.471 Edit op=0 text=[w]
+13:33:31.472   GetSel hr=00000000 rangeNil=False
+13:33:31.472   StartComp hr=00000000 compNil=False
+13:33:31.472   SetText hr=00000000
+13:33:31.523   RES hr=00000000 phr=00000000
+13:33:31.526 TestKey wParam=81 eat=1
+13:33:31.526 KeyDown wParam=81 code0=[w] cn=True
+13:33:31.527 RequestEdit op=0 ctxNil=False
+13:33:31.527 Edit op=0 text=[wq]
+13:33:31.527   SetText2 hr=00000000
+13:33:31.544   RES hr=00000000 phr=00000000
+13:33:31.649 TestKey wParam=73 eat=1
+13:33:31.650 KeyDown wParam=73 code0=[wq] cn=True
+13:33:31.650 RequestEdit op=0 ctxNil=False
+13:33:31.651 Edit op=0 text=[wqi]
+13:33:31.651   SetText2 hr=00000000
+13:33:31.716   RES hr=00000000 phr=00000000
+13:33:42.275 TestKey wParam=27 eat=1
+13:33:42.277 KeyDown wParam=27 code0=[wqi] cn=True
+13:33:42.277 RequestEdit op=2 ctxNil=False
+13:33:42.278 Edit op=2 text=[]
+13:33:42.280   RES hr=00000000 phr=00000000
+13:33:49.213 TestKey wParam=87 eat=1
+13:33:49.215 KeyDown wParam=87 code0=[] cn=True
+13:33:49.248 RequestEdit op=0 ctxNil=False
+13:33:49.248 Edit op=0 text=[w]
+13:33:49.249   GetSel hr=00000000 rangeNil=False
+13:33:49.249   StartComp hr=00000000 compNil=False
+13:33:49.250   SetText hr=00000000
+13:33:49.253   RES hr=00000000 phr=00000000
+13:33:49.311 TestKey wParam=81 eat=1
+13:33:49.313 KeyDown wParam=81 code0=[w] cn=True
+13:33:49.315 RequestEdit op=0 ctxNil=False
+13:33:49.316 Edit op=0 text=[wq]
+13:33:49.317   SetText2 hr=00000000
+13:33:49.324   RES hr=00000000 phr=00000000
+13:33:49.493 TestKey wParam=73 eat=1
+13:33:49.494 KeyDown wParam=73 code0=[wq] cn=True
+13:33:49.495 RequestEdit op=0 ctxNil=False
+13:33:49.496 Edit op=0 text=[wqi]
+13:33:49.497   SetText2 hr=00000000
+13:33:49.501   RES hr=00000000 phr=00000000
+13:33:52.250 TestKey wParam=18 eat=0
+13:33:52.596 Activate tid=88
+13:33:53.011 AdviseKeyEventSink advised=True
+13:33:53.013 Set OPENCLOSE=1 hr=00000000
